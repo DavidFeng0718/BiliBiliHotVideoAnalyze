@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "capture_ts": 1797313570,
+  "capture_ts": 1797319845,
   "source": "bilibili_popular",
   "count": 635,
   "category_stats": {
@@ -937,11 +937,20 @@
           "view": 734869,
           "like": 17120,
           "coin": 3558
+        },
+        "1h": {
+          "ts": 1797319712,
+          "view": 809324,
+          "like": 18780,
+          "coin": 3826
         }
       },
       "features": {
         "0h": {
           "like_rate": 0.023297
+        },
+        "1h": {
+          "like_rate": 0.023205
         }
       }
     },
@@ -12595,11 +12604,20 @@
           "view": 136809,
           "like": 3535,
           "coin": 858
+        },
+        "1h": {
+          "ts": 1797319799,
+          "view": 142864,
+          "like": 3704,
+          "coin": 893
         }
       },
       "features": {
         "0h": {
           "like_rate": 0.025839
+        },
+        "1h": {
+          "like_rate": 0.025927
         }
       }
     },
