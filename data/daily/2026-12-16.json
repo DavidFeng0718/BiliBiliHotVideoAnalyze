@@ -1,60 +1,60 @@
 {
   "date": "2026-12-16",
-  "capture_ts": 1797396249,
+  "capture_ts": 1797448325,
   "source": "bilibili_popular",
-  "count": 628,
+  "count": 895,
   "category_stats": {
     "65": {
       "tname": "网络游戏",
-      "video_count": 17
+      "video_count": 23
     },
     "183": {
       "tname": "影视剪辑",
-      "video_count": 21
+      "video_count": 29
     },
     "250": {
       "tname": "出行",
-      "video_count": 15
+      "video_count": 22
     },
     "85": {
       "tname": "小剧场",
-      "video_count": 11
+      "video_count": 14
     },
     "228": {
       "tname": "人文历史",
-      "video_count": 25
+      "video_count": 30
     },
     "21": {
       "tname": "日常",
-      "video_count": 116
+      "video_count": 169
     },
     "17": {
       "tname": "单机游戏",
-      "video_count": 45
+      "video_count": 65
     },
     "76": {
       "tname": "美食制作",
-      "video_count": 6
+      "video_count": 7
     },
     "24": {
       "tname": "MAD·AMV",
-      "video_count": 7
+      "video_count": 14
     },
     "256": {
       "tname": "短片",
-      "video_count": 8
+      "video_count": 11
     },
     "138": {
       "tname": "搞笑",
-      "video_count": 20
+      "video_count": 25
     },
     "172": {
       "tname": "手机游戏",
-      "video_count": 42
+      "video_count": 64
     },
     "216": {
       "tname": "鬼畜剧场",
-      "video_count": 5
+      "video_count": 9
     },
     "29": {
       "tname": "音乐现场",
@@ -62,47 +62,47 @@
     },
     "208": {
       "tname": "校园学习",
-      "video_count": 13
+      "video_count": 19
     },
     "124": {
       "tname": "社科·法律·心理",
-      "video_count": 14
+      "video_count": 17
     },
     "242": {
       "tname": "娱乐粉丝创作",
-      "video_count": 3
+      "video_count": 4
     },
     "218": {
       "tname": "喵星人",
-      "video_count": 8
+      "video_count": 12
     },
     "182": {
       "tname": "影视杂谈",
-      "video_count": 26
+      "video_count": 42
     },
     "171": {
       "tname": "电子竞技",
-      "video_count": 6
+      "video_count": 9
     },
     "27": {
       "tname": "综合",
-      "video_count": 23
+      "video_count": 26
     },
     "121": {
       "tname": "GMV",
-      "video_count": 12
+      "video_count": 18
     },
     "162": {
       "tname": "绘画",
-      "video_count": 6
+      "video_count": 8
     },
     "31": {
       "tname": "翻唱",
-      "video_count": 2
+      "video_count": 4
     },
     "210": {
       "tname": "模玩·周边",
-      "video_count": 3
+      "video_count": 4
     },
     "220": {
       "tname": "动物二创",
@@ -110,27 +110,27 @@
     },
     "201": {
       "tname": "科学科普",
-      "video_count": 13
+      "video_count": 16
     },
     "235": {
       "tname": "篮球",
-      "video_count": 2
+      "video_count": 3
     },
     "25": {
       "tname": "MMD·3D",
-      "video_count": 4
+      "video_count": 7
     },
     "252": {
       "tname": "仿妆cos",
-      "video_count": 5
+      "video_count": 7
     },
     "22": {
       "tname": "鬼畜调教",
-      "video_count": 4
+      "video_count": 6
     },
     "207": {
       "tname": "财经商业",
-      "video_count": 5
+      "video_count": 9
     },
     "161": {
       "tname": "手工",
@@ -142,7 +142,7 @@
     },
     "219": {
       "tname": "汪星人",
-      "video_count": 4
+      "video_count": 5
     },
     "238": {
       "tname": "运动综合",
@@ -154,23 +154,23 @@
     },
     "47": {
       "tname": "同人·手书",
-      "video_count": 22
+      "video_count": 36
     },
     "212": {
       "tname": "美食侦探",
-      "video_count": 11
+      "video_count": 13
     },
     "215": {
       "tname": "美食记录",
-      "video_count": 10
+      "video_count": 12
     },
     "251": {
       "tname": "三农",
-      "video_count": 2
+      "video_count": 4
     },
     "247": {
       "tname": "新能源车",
-      "video_count": 4
+      "video_count": 5
     },
     "193": {
       "tname": "MV",
@@ -178,27 +178,27 @@
     },
     "158": {
       "tname": "穿搭",
-      "video_count": 2
+      "video_count": 3
     },
     "95": {
       "tname": "数码",
-      "video_count": 15
+      "video_count": 22
     },
     "176": {
       "tname": "汽车生活",
-      "video_count": 3
+      "video_count": 4
     },
     "231": {
       "tname": "计算机技术",
-      "video_count": 5
+      "video_count": 7
     },
     "241": {
       "tname": "娱乐杂谈",
-      "video_count": 5
+      "video_count": 6
     },
     "137": {
       "tname": "明星综合",
-      "video_count": 2
+      "video_count": 3
     },
     "136": {
       "tname": "音游",
@@ -206,11 +206,11 @@
     },
     "28": {
       "tname": "原创音乐",
-      "video_count": 4
+      "video_count": 5
     },
     "86": {
       "tname": "特摄",
-      "video_count": 2
+      "video_count": 3
     },
     "126": {
       "tname": "人力VOCALOID",
@@ -218,23 +218,23 @@
     },
     "233": {
       "tname": "极客DIY",
-      "video_count": 2
+      "video_count": 4
     },
     "130": {
       "tname": "音乐综合",
-      "video_count": 6
+      "video_count": 11
     },
     "257": {
       "tname": "配音",
-      "video_count": 2
+      "video_count": 3
     },
     "253": {
       "tname": "动漫杂谈",
-      "video_count": 3
+      "video_count": 4
     },
     "213": {
       "tname": "美食测评",
-      "video_count": 2
+      "video_count": 5
     },
     "244": {
       "tname": "音乐教学",
@@ -246,11 +246,11 @@
     },
     "122": {
       "tname": "野生技能协会",
-      "video_count": 1
+      "video_count": 2
     },
     "153": {
       "tname": "国产动画",
-      "video_count": 1
+      "video_count": 2
     },
     "249": {
       "tname": "足球",
@@ -266,7 +266,7 @@
     },
     "243": {
       "tname": "乐评盘点",
-      "video_count": 1
+      "video_count": 3
     },
     "239": {
       "tname": "家居房产",
@@ -275,12 +275,44 @@
     "214": {
       "tname": "田园美食",
       "video_count": 1
+    },
+    "71": {
+      "tname": "综艺",
+      "video_count": 1
+    },
+    "229": {
+      "tname": "设计·创意",
+      "video_count": 1
+    },
+    "236": {
+      "tname": "竞技体育",
+      "video_count": 1
+    },
+    "237": {
+      "tname": "运动文化",
+      "video_count": 1
+    },
+    "168": {
+      "tname": "国产原创相关",
+      "video_count": 1
+    },
+    "205": {
+      "tname": "社会",
+      "video_count": 1
+    },
+    "26": {
+      "tname": "音MAD",
+      "video_count": 1
+    },
+    "232": {
+      "tname": "科工机械",
+      "video_count": 1
     }
   },
   "meta": {
-    "pos_count": 628,
+    "pos_count": 895,
     "neg_count": 0,
-    "total_count": 628
+    "total_count": 895
   },
   "videos": [
     {
@@ -18537,6 +18569,7749 @@
       "features": {
         "0h": {
           "like_rate": 0.016226
+        }
+      }
+    },
+    {
+      "bvid": "BV1R9mSzKET1",
+      "aid": 117796222599229,
+      "label": 1,
+      "title": "大牙 || 27考研政治——分析题抄材料教程！",
+      "url": "https://www.bilibili.com/video/BV1R9mSzKET1",
+      "tid": 208,
+      "tname": "校园学习",
+      "pubdate": 1797428016,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 404761607,
+        "name": "大牙考研",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 617996,
+          "like": 51000,
+          "coin": 50885
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.082525
+        }
+      }
+    },
+    {
+      "bvid": "BV1ZZUNzUEPu",
+      "aid": 117788404486226,
+      "label": 1,
+      "title": "吴一把！",
+      "url": "https://www.bilibili.com/video/BV1ZZUNzUEPu",
+      "tid": 218,
+      "tname": "喵星人",
+      "pubdate": 1797308644,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 21185871,
+        "name": "卖萌惯犯_",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 1006372,
+          "like": 89547,
+          "coin": 1917
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.08898
+        }
+      }
+    },
+    {
+      "bvid": "BV1cCUAzHEua",
+      "aid": 117788001831950,
+      "label": 1,
+      "title": "精编回顾！白月魁大战马克燃炸现场【2026 灵笼盛典】",
+      "url": "https://www.bilibili.com/video/BV1cCUAzHEua",
+      "tid": 71,
+      "tname": "综艺",
+      "pubdate": 1797393002,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 429711841,
+        "name": "综艺哔哔机",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 1439347,
+          "like": 3779,
+          "coin": 286
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.002625
+        }
+      }
+    },
+    {
+      "bvid": "BV1nJmUz6EvR",
+      "aid": 117795366901562,
+      "label": 1,
+      "title": "我超威！《复联5》49分拉胯开局！真的那么烂？",
+      "url": "https://www.bilibili.com/video/BV1nJmUz6EvR",
+      "tid": 182,
+      "tname": "影视杂谈",
+      "pubdate": 1797415025,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 7487399,
+        "name": "努力的Lorre",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 910832,
+          "like": 31248,
+          "coin": 3859
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.034307
+        }
+      }
+    },
+    {
+      "bvid": "BV1PxUMzME67",
+      "aid": 117791088707036,
+      "label": 1,
+      "title": "☝🤓 左右为男⚡⚡⚡",
+      "url": "https://www.bilibili.com/video/BV1PxUMzME67",
+      "tid": 22,
+      "tname": "鬼畜调教",
+      "pubdate": 1797349860,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 132344841,
+        "name": "去码头整点薯条vv",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 395587,
+          "like": 27142,
+          "coin": 941
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.068612
+        }
+      }
+    },
+    {
+      "bvid": "BV16EmUz3EH1",
+      "aid": 117795316631033,
+      "label": 1,
+      "title": "毁灭博士喝大了！非得跟他们打",
+      "url": "https://www.bilibili.com/video/BV16EmUz3EH1",
+      "tid": 172,
+      "tname": "手机游戏",
+      "pubdate": 1797414242,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3066511,
+        "name": "特效小哥studio",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 337397,
+          "like": 15076,
+          "coin": 2533
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.044683
+        }
+      }
+    },
+    {
+      "bvid": "BV1o6m1zbEzT",
+      "aid": 117794695873012,
+      "label": 1,
+      "title": "难道还有我不知道的线索！【水无月菌】",
+      "url": "https://www.bilibili.com/video/BV1o6m1zbEzT",
+      "tid": 17,
+      "tname": "单机游戏",
+      "pubdate": 1797415200,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1958342,
+        "name": "水无月菌",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 597323,
+          "like": 23190,
+          "coin": 1111
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.038823
+        }
+      }
+    },
+    {
+      "bvid": "BV1xNm2zGEAD",
+      "aid": 117794427379432,
+      "label": 1,
+      "title": "《复联5》无剧透点评！哈哈！",
+      "url": "https://www.bilibili.com/video/BV1xNm2zGEAD",
+      "tid": 182,
+      "tname": "影视杂谈",
+      "pubdate": 1797401875,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 49960899,
+        "name": "BuriedAlien",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 1706866,
+          "like": 62997,
+          "coin": 12578
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.036908
+        }
+      }
+    },
+    {
+      "bvid": "BV1MkmUzREtw",
+      "aid": 117795048129827,
+      "label": 1,
+      "title": "穷人写爽文 VS 穷人写落魄",
+      "url": "https://www.bilibili.com/video/BV1MkmUzREtw",
+      "tid": 138,
+      "tname": "搞笑",
+      "pubdate": 1797413400,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 321422126,
+        "name": "进击的金厂长",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 479190,
+          "like": 33052,
+          "coin": 3616
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.068975
+        }
+      }
+    },
+    {
+      "bvid": "BV16VUTz4E5g",
+      "aid": 117789796867945,
+      "label": 1,
+      "title": "须鲸：独属此生此世的奇观",
+      "url": "https://www.bilibili.com/video/BV16VUTz4E5g",
+      "tid": 201,
+      "tname": "科学科普",
+      "pubdate": 1797412200,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 72270557,
+        "name": "芳斯塔芙",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 355437,
+          "like": 39094,
+          "coin": 9512
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.109989
+        }
+      }
+    },
+    {
+      "bvid": "BV16nU3zME8q",
+      "aid": 117793538186889,
+      "label": 1,
+      "title": "完美的时间线",
+      "url": "https://www.bilibili.com/video/BV16nU3zME8q",
+      "tid": 24,
+      "tname": "MAD·AMV",
+      "pubdate": 1797386906,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 161924593,
+        "name": "爱维Q",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 256343,
+          "like": 39227,
+          "coin": 3958
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.153025
+        }
+      }
+    },
+    {
+      "bvid": "BV1gjmmz9EKc",
+      "aid": 117795719284222,
+      "label": 1,
+      "title": "《复联5》看完了，失望……",
+      "url": "https://www.bilibili.com/video/BV1gjmmz9EKc",
+      "tid": 182,
+      "tname": "影视杂谈",
+      "pubdate": 1797420511,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 10119428,
+        "name": "小片片说大片",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 425383,
+          "like": 14551,
+          "coin": 641
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.034207
+        }
+      }
+    },
+    {
+      "bvid": "BV1nGm2zqEL9",
+      "aid": 117794343489201,
+      "label": 1,
+      "title": "混乱稀碎！《复联5》看完主观评价！电影到底如何？",
+      "url": "https://www.bilibili.com/video/BV1nGm2zqEL9",
+      "tid": 182,
+      "tname": "影视杂谈",
+      "pubdate": 1797399491,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 39777637,
+        "name": "超英队长",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 1179433,
+          "like": 28263,
+          "coin": 3252
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.023963
+        }
+      }
+    },
+    {
+      "bvid": "BV11HCDzGEcU",
+      "aid": 117782767211826,
+      "label": 1,
+      "title": "【多多poi】《破晓》翻唱｜真相，会站在童话的最后【白银之城】",
+      "url": "https://www.bilibili.com/video/BV11HCDzGEcU",
+      "tid": 31,
+      "tname": "翻唱",
+      "pubdate": 1797393600,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 11253297,
+        "name": "多多poi丶",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 336839,
+          "like": 11216,
+          "coin": 1409
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.033298
+        }
+      }
+    },
+    {
+      "bvid": "BV1nWmDz1Eb8",
+      "aid": 117796155428974,
+      "label": 1,
+      "title": "【萌黄一槽】弥彦[青年]全技能爆料！少年执刃，水起惊澜！",
+      "url": "https://www.bilibili.com/video/BV1nWmDz1Eb8",
+      "tid": 172,
+      "tname": "手机游戏",
+      "pubdate": 1797427106,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 441897078,
+        "name": "火影忍者手游情报君",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 597945,
+          "like": 30199,
+          "coin": 2103
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.050505
+        }
+      }
+    },
+    {
+      "bvid": "BV1E5UTzoEoC",
+      "aid": 117789780213787,
+      "label": 1,
+      "title": "齐 天 大 圣【astra6.3＋kling4.5】",
+      "url": "https://www.bilibili.com/video/BV1E5UTzoEoC",
+      "tid": 183,
+      "tname": "影视剪辑",
+      "pubdate": 1797329457,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 647339319,
+        "name": "鹿幸lu",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 562981,
+          "like": 56463,
+          "coin": 17576
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.100293
+        }
+      }
+    },
+    {
+      "bvid": "BV1f9CQzuEy8",
+      "aid": 117783908058780,
+      "label": 1,
+      "title": "所有人，立即观察乳头！",
+      "url": "https://www.bilibili.com/video/BV1f9CQzuEy8",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797417000,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 173986740,
+        "name": "这个月-",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 165273,
+          "like": 7439,
+          "coin": 5313
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.04501
+        }
+      }
+    },
+    {
+      "bvid": "BV1yfUwznEG2",
+      "aid": 117788219806074,
+      "label": 1,
+      "title": "K:吼辣~我要炸了| Au:？！刚刚炸了啥！？我再睡会",
+      "url": "https://www.bilibili.com/video/BV1yfUwznEG2",
+      "tid": 122,
+      "tname": "野生技能协会",
+      "pubdate": 1797305741,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 675000886,
+        "name": "奶喵大王饿了",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 1297571,
+          "like": 90388,
+          "coin": 1648
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.069659
+        }
+      }
+    },
+    {
+      "bvid": "BV1T7UMzCEyh",
+      "aid": 117791172595427,
+      "label": 1,
+      "title": "计时器游戏之三秒感知不一样的打雪仗！",
+      "url": "https://www.bilibili.com/video/BV1T7UMzCEyh",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797351096,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3546378519186308,
+        "name": "三一八本人",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 565230,
+          "like": 25402,
+          "coin": 1842
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.044941
+        }
+      }
+    },
+    {
+      "bvid": "BV1u7UMzCE8N",
+      "aid": 117791172597216,
+      "label": 1,
+      "title": "顺直大改造S2EP4----金牌调解rapper和小蛋糕的世纪争端！",
+      "url": "https://www.bilibili.com/video/BV1u7UMzCE8N",
+      "tid": 158,
+      "tname": "穿搭",
+      "pubdate": 1797351293,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 18172988,
+        "name": "antoxic",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 703630,
+          "like": 21547,
+          "coin": 1512
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.030623
+        }
+      }
+    },
+    {
+      "bvid": "BV1XnUAzKETy",
+      "aid": 117788320531814,
+      "label": 1,
+      "title": "鲁豫对话张家齐：十米台上的月亮，会照向更远的地方 | 陈鲁豫·慢谈EP30【视频播客】",
+      "url": "https://www.bilibili.com/video/BV1XnUAzKETy",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797393600,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1479442448,
+        "name": "陈鲁豫-慢谈",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 377022,
+          "like": 11525,
+          "coin": 4169
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.030569
+        }
+      }
+    },
+    {
+      "bvid": "BV1VamUzaEqb",
+      "aid": 117794964244251,
+      "label": 1,
+      "title": "最差的复联电影？全靠情怀，质量拉完了？《复仇者联盟5》诚实观后感",
+      "url": "https://www.bilibili.com/video/BV1VamUzaEqb",
+      "tid": 182,
+      "tname": "影视杂谈",
+      "pubdate": 1797409058,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 94281836,
+        "name": "文西与阿漆",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 512214,
+          "like": 17812,
+          "coin": 900
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.034775
+        }
+      }
+    },
+    {
+      "bvid": "BV1uymUzWE3f",
+      "aid": 117795098464760,
+      "label": 1,
+      "title": "我 要 打 响 指 了！",
+      "url": "https://www.bilibili.com/video/BV1uymUzWE3f",
+      "tid": 121,
+      "tname": "GMV",
+      "pubdate": 1797413416,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 11742550,
+        "name": "哈米伦的弄笛者",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 272340,
+          "like": 45215,
+          "coin": 7709
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.166024
+        }
+      }
+    },
+    {
+      "bvid": "BV15DmfzFE1D",
+      "aid": 117785988439946,
+      "label": 1,
+      "title": "“愿我的仁慈胜过怒火”",
+      "url": "https://www.bilibili.com/video/BV15DmfzFE1D",
+      "tid": 130,
+      "tname": "音乐综合",
+      "pubdate": 1797294000,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 296465852,
+        "name": "我爱吃派大星",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 578014,
+          "like": 39894,
+          "coin": 2135
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.069019
+        }
+      }
+    },
+    {
+      "bvid": "BV1com2zqEh7",
+      "aid": 117793789841770,
+      "label": 1,
+      "title": "小缘xHanser 「破晓」翻唱 （白银之城）",
+      "url": "https://www.bilibili.com/video/BV1com2zqEh7",
+      "tid": 172,
+      "tname": "手机游戏",
+      "pubdate": 1797395400,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 11073,
+        "name": "hanser",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 382081,
+          "like": 21758,
+          "coin": 6449
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.056946
+        }
+      }
+    },
+    {
+      "bvid": "BV1sBUNzaEJY",
+      "aid": 117788890893325,
+      "label": 1,
+      "title": "《蓝色星原：旅谣》源千代PV | 此身此刃",
+      "url": "https://www.bilibili.com/video/BV1sBUNzaEJY",
+      "tid": 172,
+      "tname": "手机游戏",
+      "pubdate": 1797390000,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3546569016085336,
+        "name": "蓝色星原旅谣",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 1327677,
+          "like": 32542,
+          "coin": 21460
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.02451
+        }
+      }
+    },
+    {
+      "bvid": "BV1vmmmzaEtm",
+      "aid": 117795383673047,
+      "label": 1,
+      "title": "Roblox 可怕故事，霍布",
+      "url": "https://www.bilibili.com/video/BV1vmmmzaEtm",
+      "tid": 17,
+      "tname": "单机游戏",
+      "pubdate": 1797415514,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 15634833,
+        "name": "鲤鱼Ace",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 299590,
+          "like": 42769,
+          "coin": 16696
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.142758
+        }
+      }
+    },
+    {
+      "bvid": "BV1VemUzcEJD",
+      "aid": 117794947472816,
+      "label": 1,
+      "title": "《闺蜜，这瓜保熟？》华强丢瓜摊打架，古风闺蜜接盘！",
+      "url": "https://www.bilibili.com/video/BV1VemUzcEJD",
+      "tid": 231,
+      "tname": "计算机技术",
+      "pubdate": 1797409401,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 49746395,
+        "name": "GenJi是真想教会你",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 163259,
+          "like": 9556,
+          "coin": 1307
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.058533
+        }
+      }
+    },
+    {
+      "bvid": "BV1MjCXzsEP3",
+      "aid": 117783656466920,
+      "label": 1,
+      "title": "把老鼠药喂给兄弟，骗他是果汁...",
+      "url": "https://www.bilibili.com/video/BV1MjCXzsEP3",
+      "tid": 65,
+      "tname": "网络游戏",
+      "pubdate": 1797386400,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 18203032,
+        "name": "是橘长呀",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 431835,
+          "like": 25745,
+          "coin": 1557
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.059618
+        }
+      }
+    },
+    {
+      "bvid": "BV12bmSzpE4f",
+      "aid": 117796490976762,
+      "label": 1,
+      "title": "服务器内存库存积压：现货价暴跌约40%｜显卡日报12月17日",
+      "url": "https://www.bilibili.com/video/BV12bmSzpE4f",
+      "tid": 95,
+      "tname": "数码",
+      "pubdate": 1797433333,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 22697887,
+        "name": "芝士华莱士",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 161942,
+          "like": 8171,
+          "coin": 1558
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.050456
+        }
+      }
+    },
+    {
+      "bvid": "BV1tCm2zjEb3",
+      "aid": 117794276446516,
+      "label": 1,
+      "title": "背着女友偷偷打扮成西格玛男人…对她霸道纯爽一整天！",
+      "url": "https://www.bilibili.com/video/BV1tCm2zjEb3",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797400979,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 2342793,
+        "name": "是王小白呀",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 244107,
+          "like": 6275,
+          "coin": 4074
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.025706
+        }
+      }
+    },
+    {
+      "bvid": "BV1qsU3zvEBr",
+      "aid": 117793756284369,
+      "label": 1,
+      "title": "原神7.3版本她所眷爱的世界剧情合集（更新到主线致无垢的黎明，她所眷爱的世界，冰宫密第十三周，达妮卡宫廷女仆的自我修养",
+      "url": "https://www.bilibili.com/video/BV1qsU3zvEBr",
+      "tid": 172,
+      "tname": "手机游戏",
+      "pubdate": 1797390312,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 23084818,
+        "name": "泛音1572",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 235764,
+          "like": 4322,
+          "coin": 2032
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.018332
+        }
+      }
+    },
+    {
+      "bvid": "BV1g9kZz6Ejm",
+      "aid": 117749648984597,
+      "label": 1,
+      "title": "《异环》妮夏角色PV丨努力",
+      "url": "https://www.bilibili.com/video/BV1g9kZz6Ejm",
+      "tid": 65,
+      "tname": "网络游戏",
+      "pubdate": 1797390000,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3546636978489848,
+        "name": "异环",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 634192,
+          "like": 28503,
+          "coin": 7314
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.044944
+        }
+      }
+    },
+    {
+      "bvid": "BV16EU3z6EZo",
+      "aid": 117793555154400,
+      "label": 1,
+      "title": "《崩坏：星穹铁道》走近星穹——「艾莲：鲨鱼家政的得劲魔法」",
+      "url": "https://www.bilibili.com/video/BV16EU3z6EZo",
+      "tid": 172,
+      "tname": "手机游戏",
+      "pubdate": 1797393600,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1340190821,
+        "name": "崩坏星穹铁道",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 580912,
+          "like": 59655,
+          "coin": 6893
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.102692
+        }
+      }
+    },
+    {
+      "bvid": "BV1CgUuzTEaU",
+      "aid": 117790669283054,
+      "label": 1,
+      "title": "🔍要和我一起玩侦探的游戏吗？",
+      "url": "https://www.bilibili.com/video/BV1CgUuzTEaU",
+      "tid": 252,
+      "tname": "仿妆cos",
+      "pubdate": 1797390000,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 210752,
+        "name": "真栗",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 504632,
+          "like": 18051,
+          "coin": 2071
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.035771
+        }
+      }
+    },
+    {
+      "bvid": "BV1eWUTzSEDR",
+      "aid": 117789880746968,
+      "label": 1,
+      "title": "5万赔偿金到账那天，骂我的人更多了",
+      "url": "https://www.bilibili.com/video/BV1eWUTzSEDR",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797331237,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 420322520,
+        "name": "愈bug",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 265337,
+          "like": 36272,
+          "coin": 4504
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.136702
+        }
+      }
+    },
+    {
+      "bvid": "BV1D9m1zSEXu",
+      "aid": 117794813319904,
+      "label": 1,
+      "title": "给我看出幸福者退让了。《复联5》无剧透影评",
+      "url": "https://www.bilibili.com/video/BV1D9m1zSEXu",
+      "tid": 182,
+      "tname": "影视杂谈",
+      "pubdate": 1797406813,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3386870,
+        "name": "轩邈Elias",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 337574,
+          "like": 9832,
+          "coin": 589
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.029125
+        }
+      }
+    },
+    {
+      "bvid": "BV18tUAzhExv",
+      "aid": 117787968149307,
+      "label": 1,
+      "title": "教大家一个新时代的齐民要术",
+      "url": "https://www.bilibili.com/video/BV18tUAzhExv",
+      "tid": 171,
+      "tname": "电子竞技",
+      "pubdate": 1797301909,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3546919018170773,
+        "name": "熊大爱抽象",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 1227375,
+          "like": 41299,
+          "coin": 2797
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.033648
+        }
+      }
+    },
+    {
+      "bvid": "BV1DQUKzrEVF",
+      "aid": 117790233075309,
+      "label": 1,
+      "title": "日本蟹腿自助返场！挑战目标400根蟹腿，我们能成功吗？？",
+      "url": "https://www.bilibili.com/video/BV1DQUKzrEVF",
+      "tid": 212,
+      "tname": "美食侦探",
+      "pubdate": 1797391800,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 405279279,
+        "name": "平平出击",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 386711,
+          "like": 19706,
+          "coin": 4947
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.050958
+        }
+      }
+    },
+    {
+      "bvid": "BV1pMC9zUEaa",
+      "aid": 117783153084110,
+      "label": 1,
+      "title": "当姐弟在回家路上偶遇：",
+      "url": "https://www.bilibili.com/video/BV1pMC9zUEaa",
+      "tid": 24,
+      "tname": "MAD·AMV",
+      "pubdate": 1797247800,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 470842117,
+        "name": "龙女仆加的小林酱",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 760795,
+          "like": 67838,
+          "coin": 726
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.089167
+        }
+      }
+    },
+    {
+      "bvid": "BV1bBm2zSEDb",
+      "aid": 117794259672909,
+      "label": 1,
+      "title": "《全网最不想逃离原生家庭之人》",
+      "url": "https://www.bilibili.com/video/BV1bBm2zSEDb",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797415200,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 70429299,
+        "name": "嘞是唐孃孃",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 261816,
+          "like": 47268,
+          "coin": 804
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.180539
+        }
+      }
+    },
+    {
+      "bvid": "BV1pBUAz9Er1",
+      "aid": 117788119140799,
+      "label": 1,
+      "title": "无感设计，是你从没夸过它，却偷偷让你舒服",
+      "url": "https://www.bilibili.com/video/BV1pBUAz9Er1",
+      "tid": 229,
+      "tname": "设计·创意",
+      "pubdate": 1797309000,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3546649993414714,
+        "name": "薛小聿",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 666026,
+          "like": 42014,
+          "coin": 1231
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.063082
+        }
+      }
+    },
+    {
+      "bvid": "BV1xgmDzsE3k",
+      "aid": 117796037986672,
+      "label": 1,
+      "title": "见证首个5亿总伤！米安奥达120s 423wDPS！",
+      "url": "https://www.bilibili.com/video/BV1xgmDzsE3k",
+      "tid": 172,
+      "tname": "手机游戏",
+      "pubdate": 1797425125,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 433247432,
+        "name": "噎死魔神的噎羊",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 126333,
+          "like": 4567,
+          "coin": 1424
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.03615
+        }
+      }
+    },
+    {
+      "bvid": "BV199mSzKE1v",
+      "aid": 117796222600385,
+      "label": 1,
+      "title": "G20落幕： 各国都想要得到什么？",
+      "url": "https://www.bilibili.com/video/BV199mSzKE1v",
+      "tid": 124,
+      "tname": "社科·法律·心理",
+      "pubdate": 1797430010,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 346563107,
+        "name": "波士顿圆脸",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 182619,
+          "like": 14031,
+          "coin": 908
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.076832
+        }
+      }
+    },
+    {
+      "bvid": "BV14Am2zCEFy",
+      "aid": 117794377046504,
+      "label": 1,
+      "title": "《复联5》首映无剧透影评：巅峰难再！七年烂账没清完，好在下限保住了！",
+      "url": "https://www.bilibili.com/video/BV14Am2zCEFy",
+      "tid": 182,
+      "tname": "影视杂谈",
+      "pubdate": 1797400277,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 942755,
+        "name": "迷影至下Filmlast",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 416301,
+          "like": 9079,
+          "coin": 744
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.021809
+        }
+      }
+    },
+    {
+      "bvid": "BV1E5UTzoELb",
+      "aid": 117789780217721,
+      "label": 1,
+      "title": "这一刻，你是我见过胆子最大的人",
+      "url": "https://www.bilibili.com/video/BV1E5UTzoELb",
+      "tid": 182,
+      "tname": "影视杂谈",
+      "pubdate": 1797329731,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 43887712,
+        "name": "爱睡觉的_Koala",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 646352,
+          "like": 38880,
+          "coin": 537
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.060153
+        }
+      }
+    },
+    {
+      "bvid": "BV1oKmmz8EVi",
+      "aid": 117794024722722,
+      "label": 1,
+      "title": "做了把会飞的锤子...",
+      "url": "https://www.bilibili.com/video/BV1oKmmz8EVi",
+      "tid": 95,
+      "tname": "数码",
+      "pubdate": 1797394847,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1192648858,
+        "name": "何同学工作室",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 556107,
+          "like": 36038,
+          "coin": 3514
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.064804
+        }
+      }
+    },
+    {
+      "bvid": "BV1tPmUzDEVi",
+      "aid": 117795199129714,
+      "label": 1,
+      "title": "女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】",
+      "url": "https://www.bilibili.com/video/BV1tPmUzDEVi",
+      "tid": 24,
+      "tname": "MAD·AMV",
+      "pubdate": 1797412228,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 570592,
+        "name": "真誠最高",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 79679,
+          "like": 9901,
+          "coin": 2584
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.124261
+        }
+      }
+    },
+    {
+      "bvid": "BV1ukmUzREM1",
+      "aid": 117795048136227,
+      "label": 1,
+      "title": "烂穿地心，恶心观众:《复联5》最真实点评！",
+      "url": "https://www.bilibili.com/video/BV1ukmUzREM1",
+      "tid": 182,
+      "tname": "影视杂谈",
+      "pubdate": 1797410411,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 268157496,
+        "name": "兰特尔Lantern",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 193220,
+          "like": 4053,
+          "coin": 554
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.020976
+        }
+      }
+    },
+    {
+      "bvid": "BV14gCxzCEmi",
+      "aid": 117766493314396,
+      "label": 1,
+      "title": "人生原来总是会差一步美满",
+      "url": "https://www.bilibili.com/video/BV14gCxzCEmi",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1796974253,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1561416664,
+        "name": "盼安儿",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 263397,
+          "like": 27787,
+          "coin": 11597
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.105495
+        }
+      }
+    },
+    {
+      "bvid": "BV1iEUNzLEAU",
+      "aid": 117789176111098,
+      "label": 1,
+      "title": "冻梨的花式吃法你一定没见过",
+      "url": "https://www.bilibili.com/video/BV1iEUNzLEAU",
+      "tid": 251,
+      "tname": "三农",
+      "pubdate": 1797320887,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 568588287,
+        "name": "八零彪子",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 664898,
+          "like": 33471,
+          "coin": 772
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.05034
+        }
+      }
+    },
+    {
+      "bvid": "BV15XUgztEui",
+      "aid": 117791625648470,
+      "label": 1,
+      "title": "飞天太子烧太庙，漏风木板挡大炮，明史迎来史诗级爆笑 | 两京十五日",
+      "url": "https://www.bilibili.com/video/BV15XUgztEui",
+      "tid": 182,
+      "tname": "影视杂谈",
+      "pubdate": 1797393600,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 628427286,
+        "name": "蜡笔小坨恰恰恰",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 257670,
+          "like": 22704,
+          "coin": 13790
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.088113
+        }
+      }
+    },
+    {
+      "bvid": "BV1z5UTzdEZX",
+      "aid": 117789780088176,
+      "label": 1,
+      "title": "短发党启蒙！谁才是你心中最美的短发女生？",
+      "url": "https://www.bilibili.com/video/BV1z5UTzdEZX",
+      "tid": 253,
+      "tname": "动漫杂谈",
+      "pubdate": 1797334620,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1405515989,
+        "name": "The梁某人",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 800915,
+          "like": 49807,
+          "coin": 738
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.062188
+        }
+      }
+    },
+    {
+      "bvid": "BV1iDmSzMEtz",
+      "aid": 117796188987099,
+      "label": 1,
+      "title": "你演都不演了是吧？",
+      "url": "https://www.bilibili.com/video/BV1iDmSzMEtz",
+      "tid": 172,
+      "tname": "手机游戏",
+      "pubdate": 1797427541,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3493113414814567,
+        "name": "高子巷",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 117069,
+          "like": 17369,
+          "coin": 5142
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.148365
+        }
+      }
+    },
+    {
+      "bvid": "BV1DqyNztEVf",
+      "aid": 117773472634300,
+      "label": 1,
+      "title": "卖货一分不赚？还有这种事？挑战帮农户一天卖光！",
+      "url": "https://www.bilibili.com/video/BV1DqyNztEVf",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797134400,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 480366389,
+        "name": "溫暖的冷风",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 539956,
+          "like": 26702,
+          "coin": 819
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.049452
+        }
+      }
+    },
+    {
+      "bvid": "BV1wiCRzJExq",
+      "aid": 117784612771589,
+      "label": 1,
+      "title": "牢玩家一个人换了对面4个，但剩下的队友没人拆塔",
+      "url": "https://www.bilibili.com/video/BV1wiCRzJExq",
+      "tid": 17,
+      "tname": "单机游戏",
+      "pubdate": 1797382800,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 268941858,
+        "name": "磊哥游戏",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 416009,
+          "like": 28105,
+          "coin": 905
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.067559
+        }
+      }
+    },
+    {
+      "bvid": "BV1cbUKztEEZ",
+      "aid": 117790484727091,
+      "label": 1,
+      "title": "“他们做的事情，会让你感动！”货车司机在不影响通行的情况下，路边停车吃饭，回来竟发现车尾多了一道护栏……@今日关注",
+      "url": "https://www.bilibili.com/video/BV1cbUKztEEZ",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797340277,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1131457022,
+        "name": "人民日报",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 911165,
+          "like": 78063,
+          "coin": 1272
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.085674
+        }
+      }
+    },
+    {
+      "bvid": "BV1rtCDzMEpe",
+      "aid": 117782968533782,
+      "label": 1,
+      "title": "方便面指数到底靠不靠谱？",
+      "url": "https://www.bilibili.com/video/BV1rtCDzMEpe",
+      "tid": 207,
+      "tname": "财经商业",
+      "pubdate": 1797225800,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 23326926,
+        "name": "柳行长",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 706270,
+          "like": 27413,
+          "coin": 506
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.038814
+        }
+      }
+    },
+    {
+      "bvid": "BV11SU3zEEeh",
+      "aid": 117793487914211,
+      "label": 1,
+      "title": "【崩铁】联动角色艾莲+耀嘉音综合测评：羁绊之力！武器对比+技能解读+遗器选择+星魂提升！",
+      "url": "https://www.bilibili.com/video/BV11SU3zEEeh",
+      "tid": 172,
+      "tname": "手机游戏",
+      "pubdate": 1797393600,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 43222001,
+        "name": "卡特亚",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 296235,
+          "like": 18868,
+          "coin": 1849
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.063693
+        }
+      }
+    },
+    {
+      "bvid": "BV1DLmmzWEoo",
+      "aid": 117795736001922,
+      "label": 1,
+      "title": "⭐",
+      "url": "https://www.bilibili.com/video/BV1DLmmzWEoo",
+      "tid": 236,
+      "tname": "竞技体育",
+      "pubdate": 1797420580,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3537121358908282,
+        "name": "ishowspeedsui",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 256451,
+          "like": 34839,
+          "coin": 1220
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.135851
+        }
+      }
+    },
+    {
+      "bvid": "BV1ybmmzyEJi",
+      "aid": 117795853435886,
+      "label": 1,
+      "title": "我们用AI，拆解了同济高数",
+      "url": "https://www.bilibili.com/video/BV1ybmmzyEJi",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797422389,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 441167301,
+        "name": "分析学爱好者",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 107282,
+          "like": 4048,
+          "coin": 701
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.037732
+        }
+      }
+    },
+    {
+      "bvid": "BV1TsUgz2Ed9",
+      "aid": 117791994680623,
+      "label": 1,
+      "title": "“人类真的可以承受失去妈妈的痛苦吗”",
+      "url": "https://www.bilibili.com/video/BV1TsUgz2Ed9",
+      "tid": 130,
+      "tname": "音乐综合",
+      "pubdate": 1797380400,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 296465852,
+        "name": "我爱吃派大星",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 136874,
+          "like": 19307,
+          "coin": 6137
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.141057
+        }
+      }
+    },
+    {
+      "bvid": "BV1LDmfzFEGR",
+      "aid": 117785988437474,
+      "label": 1,
+      "title": "爱弥斯｜cos妆教全程分享",
+      "url": "https://www.bilibili.com/video/BV1LDmfzFEGR",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797271803,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3706959633058571,
+        "name": "笨笨小TT",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 256785,
+          "like": 35040,
+          "coin": 864
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.136457
+        }
+      }
+    },
+    {
+      "bvid": "BV14gmDzsESc",
+      "aid": 117796037990354,
+      "label": 1,
+      "title": "刘华强到底有多狠？在警方眼皮底下作案，连老牌黑道都敢动？！【一千零一部】",
+      "url": "https://www.bilibili.com/video/BV14gmDzsESc",
+      "tid": 182,
+      "tname": "影视杂谈",
+      "pubdate": 1797425631,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 927587,
+        "name": "木鱼水心",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 144311,
+          "like": 13619,
+          "coin": 4893
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.094373
+        }
+      }
+    },
+    {
+      "bvid": "BV1i3UAzGEmg",
+      "aid": 117788354022217,
+      "label": 1,
+      "title": "只有善良的人，才会因为点个外卖而这么愧疚吧",
+      "url": "https://www.bilibili.com/video/BV1i3UAzGEmg",
+      "tid": 219,
+      "tname": "汪星人",
+      "pubdate": 1797307739,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1320609115,
+        "name": "东北小边牧",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 394633,
+          "like": 46554,
+          "coin": 800
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.117968
+        }
+      }
+    },
+    {
+      "bvid": "BV1wTUTzaEJc",
+      "aid": 117789864037924,
+      "label": 1,
+      "title": "当我的女儿学会了放光线！",
+      "url": "https://www.bilibili.com/video/BV1wTUTzaEJc",
+      "tid": 183,
+      "tname": "影视剪辑",
+      "pubdate": 1797331310,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3066511,
+        "name": "特效小哥studio",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 821900,
+          "like": 26447,
+          "coin": 988
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.032178
+        }
+      }
+    },
+    {
+      "bvid": "BV1uZUMzjEmf",
+      "aid": 117791072001650,
+      "label": 1,
+      "title": "我去，堵不住，关不住，家里都快能划船了！",
+      "url": "https://www.bilibili.com/video/BV1uZUMzjEmf",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797349423,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 11332884,
+        "name": "Key725",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 396625,
+          "like": 25535,
+          "coin": 871
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.064381
+        }
+      }
+    },
+    {
+      "bvid": "BV1aommz4ESc",
+      "aid": 117795618756390,
+      "label": 1,
+      "title": "赛级忍人❌ 赛级狼人✅",
+      "url": "https://www.bilibili.com/video/BV1aommz4ESc",
+      "tid": 182,
+      "tname": "影视杂谈",
+      "pubdate": 1797419031,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 27218150,
+        "name": "刘哔电影",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 113858,
+          "like": 8666,
+          "coin": 5551
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.076112
+        }
+      }
+    },
+    {
+      "bvid": "BV14KmUzJE8v",
+      "aid": 117795182352463,
+      "label": 1,
+      "title": "那些初中辍学的农村女生的路该往哪里走？【农村青年录】",
+      "url": "https://www.bilibili.com/video/BV14KmUzJE8v",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797413520,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 409842788,
+        "name": "这是个令人疑惑的星球",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 156095,
+          "like": 9042,
+          "coin": 5413
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.057926
+        }
+      }
+    },
+    {
+      "bvid": "BV14qUNzAEe3",
+      "aid": 117788706347038,
+      "label": 1,
+      "title": "再见了，地球",
+      "url": "https://www.bilibili.com/video/BV14qUNzAEe3",
+      "tid": 216,
+      "tname": "鬼畜剧场",
+      "pubdate": 1797323400,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 354181171,
+        "name": "GunDio菠萝",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 420552,
+          "like": 35933,
+          "coin": 1207
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.085442
+        }
+      }
+    },
+    {
+      "bvid": "BV1bBm2zSEgr",
+      "aid": 117794259666455,
+      "label": 1,
+      "title": "探秘全世界最爱中餐国家，1/10人有中国血统！中餐有多受欢迎？",
+      "url": "https://www.bilibili.com/video/BV1bBm2zSEgr",
+      "tid": 250,
+      "tname": "出行",
+      "pubdate": 1797411600,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 447317111,
+        "name": "Meetfood觅食",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 222917,
+          "like": 18911,
+          "coin": 4746
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.084834
+        }
+      }
+    },
+    {
+      "bvid": "BV1C5U3zGEBU",
+      "aid": 117793605294338,
+      "label": 1,
+      "title": "原神咖啡店开始营业!",
+      "url": "https://www.bilibili.com/video/BV1C5U3zGEBU",
+      "tid": 47,
+      "tname": "同人·手书",
+      "pubdate": 1797387830,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 249733858,
+        "name": "橙岚ck",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 213612,
+          "like": 46275,
+          "coin": 6172
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.216631
+        }
+      }
+    },
+    {
+      "bvid": "BV1gYC9zaEUX",
+      "aid": 117785032133570,
+      "label": 1,
+      "title": "今天我是昆虫科路医生，来帮螳螂做驱虫！",
+      "url": "https://www.bilibili.com/video/BV1gYC9zaEUX",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797289200,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 629830082,
+        "name": "路无边616",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 366892,
+          "like": 19747,
+          "coin": 756
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.053822
+        }
+      }
+    },
+    {
+      "bvid": "BV1xmU3zSEsQ",
+      "aid": 117793437519869,
+      "label": 1,
+      "title": "监狱是怎么设计的？权威完整拆解监狱流程【三角洲地图精讲】",
+      "url": "https://www.bilibili.com/video/BV1xmU3zSEsQ",
+      "tid": 25,
+      "tname": "MMD·3D",
+      "pubdate": 1797386400,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 286382837,
+        "name": "RonHeights",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 121536,
+          "like": 9863,
+          "coin": 4060
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.081153
+        }
+      }
+    },
+    {
+      "bvid": "BV16jC9zVEwe",
+      "aid": 117783069269698,
+      "label": 1,
+      "title": "小时候对crush表达喜欢",
+      "url": "https://www.bilibili.com/video/BV16jC9zVEwe",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797227240,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 498701954,
+        "name": "我不是王子龙",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 1138270,
+          "like": 72700,
+          "coin": 758
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.063869
+        }
+      }
+    },
+    {
+      "bvid": "BV1WSm2zGE2c",
+      "aid": 117794209340980,
+      "label": 1,
+      "title": "我就说她是好女孩吧",
+      "url": "https://www.bilibili.com/video/BV1WSm2zGE2c",
+      "tid": 172,
+      "tname": "手机游戏",
+      "pubdate": 1797399074,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 6875363,
+        "name": "不是的的是のの",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 220380,
+          "like": 11691,
+          "coin": 1241
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.053049
+        }
+      }
+    },
+    {
+      "bvid": "BV1NMUuzzEE8",
+      "aid": 117790619014510,
+      "label": 1,
+      "title": "假如MAPPA制作了♠️承太郎 VS 迪亚波罗♠️动画【极致打戏】【bilibilionly同人扶持计划】",
+      "url": "https://www.bilibili.com/video/BV1NMUuzzEE8",
+      "tid": 27,
+      "tname": "综合",
+      "pubdate": 1797342424,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 535601805,
+        "name": "Mr丶Ass",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 154895,
+          "like": 11502,
+          "coin": 932
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.074257
+        }
+      }
+    },
+    {
+      "bvid": "BV1rjmUzkE5U",
+      "aid": 117795333408664,
+      "label": 1,
+      "title": "冰激凌挑战赛，冠军2666元！神仙打架，十斤都拿不到第一？",
+      "url": "https://www.bilibili.com/video/BV1rjmUzkE5U",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797414976,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 8263502,
+        "name": "橙飞一下",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 216238,
+          "like": 11389,
+          "coin": 1703
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.052669
+        }
+      }
+    },
+    {
+      "bvid": "BV1XeU3zbEGL",
+      "aid": 117793320144344,
+      "label": 1,
+      "title": "我把威龙的一生做成了游戏！干员故事游戏化01 群星计划——威龙【B站AI创造公开赛】",
+      "url": "https://www.bilibili.com/video/BV1XeU3zbEGL",
+      "tid": 17,
+      "tname": "单机游戏",
+      "pubdate": 1797383779,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 336273011,
+        "name": "157幺伍丌",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 117952,
+          "like": 9232,
+          "coin": 10624
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.078269
+        }
+      }
+    },
+    {
+      "bvid": "BV1mjUKziEAQ",
+      "aid": 117790350640779,
+      "label": 1,
+      "title": "似 她 不 是 她",
+      "url": "https://www.bilibili.com/video/BV1mjUKziEAQ",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797391200,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 9130832,
+        "name": "张八筒筒",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 381035,
+          "like": 23500,
+          "coin": 743
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.061674
+        }
+      }
+    },
+    {
+      "bvid": "BV1n9m2zzEHJ",
+      "aid": 117793890569902,
+      "label": 1,
+      "title": "【推理海龟汤】悉数撤下的宣传横幅，亟待修改的治疗方案。五位侦探能否窥见，诗织小姐那颗温柔的心？",
+      "url": "https://www.bilibili.com/video/BV1n9m2zzEHJ",
+      "tid": 228,
+      "tname": "人文历史",
+      "pubdate": 1797414600,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3546824214317878,
+        "name": "Sz推理之夜",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 100959,
+          "like": 12136,
+          "coin": 7415
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.120207
+        }
+      }
+    },
+    {
+      "bvid": "BV1PSm2zGE7G",
+      "aid": 117794209275437,
+      "label": 1,
+      "title": "【巫师】中国出口，屠戮全球，年度盘点中企海外成绩",
+      "url": "https://www.bilibili.com/video/BV1PSm2zGE7G",
+      "tid": 207,
+      "tname": "财经商业",
+      "pubdate": 1797397234,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 472747194,
+        "name": "巫师财经",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 195498,
+          "like": 9624,
+          "coin": 2986
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.049228
+        }
+      }
+    },
+    {
+      "bvid": "BV19ummztEx9",
+      "aid": 117793924055277,
+      "label": 1,
+      "title": "于长夜中迎向破晓丨白银之城主题曲翻唱【喵☆酱】",
+      "url": "https://www.bilibili.com/video/BV19ummztEx9",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797402157,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1677445,
+        "name": "喵☆酱",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 179013,
+          "like": 16805,
+          "coin": 2300
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.093876
+        }
+      }
+    },
+    {
+      "bvid": "BV1ZgUNzDEk3",
+      "aid": 117788991622278,
+      "label": 1,
+      "title": "假如上学要走宫崎英高小时候的路",
+      "url": "https://www.bilibili.com/video/BV1ZgUNzDEk3",
+      "tid": 17,
+      "tname": "单机游戏",
+      "pubdate": 1797325200,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 515362795,
+        "name": "咖波不是大份doro",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 161661,
+          "like": 12602,
+          "coin": 1583
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.077953
+        }
+      }
+    },
+    {
+      "bvid": "BV1uzmUzoEob",
+      "aid": 117794880358005,
+      "label": 1,
+      "title": "如果上学是一款游戏",
+      "url": "https://www.bilibili.com/video/BV1uzmUzoEob",
+      "tid": 85,
+      "tname": "小剧场",
+      "pubdate": 1797411600,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3546746680511302,
+        "name": "张开-",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 172754,
+          "like": 17746,
+          "coin": 994
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.102724
+        }
+      }
+    },
+    {
+      "bvid": "BV1EXUAz5EFQ",
+      "aid": 117787699712097,
+      "label": 1,
+      "title": "刚出炉的Kling4.5preview，结果出乎意料，很强很强。",
+      "url": "https://www.bilibili.com/video/BV1EXUAz5EFQ",
+      "tid": 27,
+      "tname": "综合",
+      "pubdate": 1797297775,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1222875058,
+        "name": "龙腾呀ya",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 364139,
+          "like": 39245,
+          "coin": 2841
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.107775
+        }
+      }
+    },
+    {
+      "bvid": "BV1cdm2zMErZ",
+      "aid": 117793873730167,
+      "label": 1,
+      "title": "律师盲选大挑战！大家觉得我选的实习律师怎么样？",
+      "url": "https://www.bilibili.com/video/BV1cdm2zMErZ",
+      "tid": 124,
+      "tname": "社科·法律·心理",
+      "pubdate": 1797393600,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 13651973,
+        "name": "郭庆梓律师",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 211817,
+          "like": 14487,
+          "coin": 953
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.068394
+        }
+      }
+    },
+    {
+      "bvid": "BV12UmUzDEH2",
+      "aid": 117794981156960,
+      "label": 1,
+      "title": "【万字拆解】“大虾”难民血泪史！8.4分，让好莱坞羞愧的另类科幻《第九区》三年又三年，鸽到地老天荒！——球4：流亡地球",
+      "url": "https://www.bilibili.com/video/BV12UmUzDEH2",
+      "tid": 182,
+      "tname": "影视杂谈",
+      "pubdate": 1797411600,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 245069296,
+        "name": "迷影区间",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 135237,
+          "like": 6642,
+          "coin": 1205
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.049114
+        }
+      }
+    },
+    {
+      "bvid": "BV169CQzgEv5",
+      "aid": 117783908194581,
+      "label": 1,
+      "title": "学校突然来很多黑衣人？",
+      "url": "https://www.bilibili.com/video/BV169CQzgEv5",
+      "tid": 85,
+      "tname": "小剧场",
+      "pubdate": 1797325200,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 403881577,
+        "name": "诸葛皮皮9527",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 719949,
+          "like": 73228,
+          "coin": 591
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.101713
+        }
+      }
+    },
+    {
+      "bvid": "BV1SYUTzCEq5",
+      "aid": 117789578823037,
+      "label": 1,
+      "title": "Free Loop《库奇玛齐以给给，急急那如律令》",
+      "url": "https://www.bilibili.com/video/BV1SYUTzCEq5",
+      "tid": 216,
+      "tname": "鬼畜剧场",
+      "pubdate": 1797326714,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 370269586,
+        "name": "枫青衡",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 307847,
+          "like": 21760,
+          "coin": 1243
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.070684
+        }
+      }
+    },
+    {
+      "bvid": "BV1ytmmzLEDu",
+      "aid": 117795870212268,
+      "label": 1,
+      "title": "中国最神奇的县城，居然接壤了三个国家？？！",
+      "url": "https://www.bilibili.com/video/BV1ytmmzLEDu",
+      "tid": 250,
+      "tname": "出行",
+      "pubdate": 1797424043,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 286737038,
+        "name": "十七岁歌手想打中单",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 71242,
+          "like": 3372,
+          "coin": 1085
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.047332
+        }
+      }
+    },
+    {
+      "bvid": "BV1RSmmzcERn",
+      "aid": 117795434076201,
+      "label": 1,
+      "title": "【拉片】这才是我想要的影视化《哈利·波特》｜剧版终极预告万字解析",
+      "url": "https://www.bilibili.com/video/BV1RSmmzcERn",
+      "tid": 228,
+      "tname": "人文历史",
+      "pubdate": 1797415949,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 19118158,
+        "name": "宁止水-",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 69265,
+          "like": 6512,
+          "coin": 6397
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.094016
+        }
+      }
+    },
+    {
+      "bvid": "BV1deUwzqETz",
+      "aid": 117786340760287,
+      "label": 1,
+      "title": "我特喵的就是玩不起.",
+      "url": "https://www.bilibili.com/video/BV1deUwzqETz",
+      "tid": 237,
+      "tname": "运动文化",
+      "pubdate": 1797277165,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 702952164,
+        "name": "ponysig",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 771511,
+          "like": 32804,
+          "coin": 593
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.042519
+        }
+      }
+    },
+    {
+      "bvid": "BV1yTUuzuEUG",
+      "aid": 117790635721517,
+      "label": 1,
+      "title": "我的吉他会唱哈基米！",
+      "url": "https://www.bilibili.com/video/BV1yTUuzuEUG",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797342558,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 430081734,
+        "name": "silica_gel",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 122386,
+          "like": 20828,
+          "coin": 1927
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.170183
+        }
+      }
+    },
+    {
+      "bvid": "BV1xDmUzJEuS",
+      "aid": 117795031423101,
+      "label": 1,
+      "title": "一顿饭28000只为拍摄“世界最美餐厅”分享给大家！",
+      "url": "https://www.bilibili.com/video/BV1xDmUzJEuS",
+      "tid": 213,
+      "tname": "美食测评",
+      "pubdate": 1797415708,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 2920960,
+        "name": "大祥哥来了",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 171050,
+          "like": 6858,
+          "coin": 1508
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.040094
+        }
+      }
+    },
+    {
+      "bvid": "BV1UfUMzyEDJ",
+      "aid": 117791055157514,
+      "label": 1,
+      "title": "进入318川藏线成功抵达林芝地界想不到竟然还能捡到宝贵物资真是太幸运了，天气寒冷躲在小房车里用捡来的煤取暖煮烤鱼吃太舒服了",
+      "url": "https://www.bilibili.com/video/BV1UfUMzyEDJ",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797412800,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3546387130092158,
+        "name": "阿程的小房车之旅",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 155502,
+          "like": 10051,
+          "coin": 2680
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.064636
+        }
+      }
+    },
+    {
+      "bvid": "BV1B5UTzdEfQ",
+      "aid": 117789780082715,
+      "label": 1,
+      "title": "网红零食测评翻车记录第二弹",
+      "url": "https://www.bilibili.com/video/BV1B5UTzdEfQ",
+      "tid": 212,
+      "tname": "美食侦探",
+      "pubdate": 1797330027,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 29583105,
+        "name": "可乐很真实-",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 175577,
+          "like": 13703,
+          "coin": 772
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.078046
+        }
+      }
+    },
+    {
+      "bvid": "BV1zNUAzjEhr",
+      "aid": 117788152695143,
+      "label": 1,
+      "title": "游乐疯了 到处吃人",
+      "url": "https://www.bilibili.com/video/BV1zNUAzjEhr",
+      "tid": 216,
+      "tname": "鬼畜剧场",
+      "pubdate": 1797307200,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 7873222,
+        "name": "修2",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 318662,
+          "like": 11908,
+          "coin": 602
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.037369
+        }
+      }
+    },
+    {
+      "bvid": "BV1CgUuzTEYS",
+      "aid": 117790669282987,
+      "label": 1,
+      "title": "面对面漫威总裁 | 18年38部电影，路人还能看懂《复联5》吗？",
+      "url": "https://www.bilibili.com/video/BV1CgUuzTEYS",
+      "tid": 207,
+      "tname": "财经商业",
+      "pubdate": 1797393600,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3493108557809994,
+        "name": "空山猎人",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 194630,
+          "like": 11341,
+          "coin": 645
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.05827
+        }
+      }
+    },
+    {
+      "bvid": "BV1EHmUzuEGx",
+      "aid": 117795350120746,
+      "label": 1,
+      "title": "毁灭博士，为什么你要骗我！！！【复联5搞笑二创】",
+      "url": "https://www.bilibili.com/video/BV1EHmUzuEGx",
+      "tid": 216,
+      "tname": "鬼畜剧场",
+      "pubdate": 1797414987,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 327838817,
+        "name": "明灯-专注脑洞一百年",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 94112,
+          "like": 4441,
+          "coin": 755
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.047188
+        }
+      }
+    },
+    {
+      "bvid": "BV1abCkzvEmJ",
+      "aid": 117777197173712,
+      "label": 1,
+      "title": "【破晓】｜冲破囚笼飞向天空｜于梓贝 COVER",
+      "url": "https://www.bilibili.com/video/BV1abCkzvEmJ",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797393600,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 100843338,
+        "name": "于梓贝的id",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 350091,
+          "like": 12649,
+          "coin": 2599
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.036131
+        }
+      }
+    },
+    {
+      "bvid": "BV167m2zPEKM",
+      "aid": 117794561661675,
+      "label": 1,
+      "title": "统一战争700年！就算是帝皇也得感叹人类的坚韧！【达奇】战锤30K 统一战争秘录",
+      "url": "https://www.bilibili.com/video/BV167m2zPEKM",
+      "tid": 121,
+      "tname": "GMV",
+      "pubdate": 1797418800,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 157761,
+        "name": "达奇上校",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 96097,
+          "like": 7911,
+          "coin": 2721
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.082323
+        }
+      }
+    },
+    {
+      "bvid": "BV1Lsm2zbESH",
+      "aid": 117794477711178,
+      "label": 1,
+      "title": "我是一名穿越到灾难前夕的退伍军人，这一次我不仅要在这场危机中存活下去，还要亲手解决这场毁灭人类的灾难。《生存日志》最高难度",
+      "url": "https://www.bilibili.com/video/BV1Lsm2zbESH",
+      "tid": 17,
+      "tname": "单机游戏",
+      "pubdate": 1797420600,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 32873498,
+        "name": "林小天丿",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 68667,
+          "like": 8881,
+          "coin": 2470
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.129334
+        }
+      }
+    },
+    {
+      "bvid": "BV1GEmSzcEKG",
+      "aid": 117796541374011,
+      "label": 1,
+      "title": "【龙女塔罗】聊聊你生命中注定有的好运气",
+      "url": "https://www.bilibili.com/video/BV1GEmSzcEKG",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797432895,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 476706561,
+        "name": "龙女塔罗",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 41563,
+          "like": 4126,
+          "coin": 3041
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.099271
+        }
+      }
+    },
+    {
+      "bvid": "BV1JiCRzJEQ2",
+      "aid": 117784612834350,
+      "label": 1,
+      "title": "《吃苦》",
+      "url": "https://www.bilibili.com/video/BV1JiCRzJEQ2",
+      "tid": 256,
+      "tname": "短片",
+      "pubdate": 1797250688,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3632318726015705,
+        "name": "何艺为_",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 2311077,
+          "like": 36326,
+          "coin": 676
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.015718
+        }
+      }
+    },
+    {
+      "bvid": "BV1AemmzGE6K",
+      "aid": 117795803173027,
+      "label": 1,
+      "title": "突然想到曾经看杂志的时光，那就穿越回去做一回古早时尚杂志模特！你当年最爱哪一本？",
+      "url": "https://www.bilibili.com/video/BV1AemmzGE6K",
+      "tid": 85,
+      "tname": "小剧场",
+      "pubdate": 1797421844,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 474853499,
+        "name": "李如儒也是李蠕蠕",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 97958,
+          "like": 14473,
+          "coin": 1585
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.147747
+        }
+      }
+    },
+    {
+      "bvid": "BV1cuUTzcEBH",
+      "aid": 117789847261096,
+      "label": 1,
+      "title": "“这一刻，感受女皇魅力的天花板”",
+      "url": "https://www.bilibili.com/video/BV1cuUTzcEBH",
+      "tid": 24,
+      "tname": "MAD·AMV",
+      "pubdate": 1797415200,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1542136,
+        "name": "三栗lili",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 112616,
+          "like": 11435,
+          "coin": 2291
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.10154
+        }
+      }
+    },
+    {
+      "bvid": "BV1NUmUzDEew",
+      "aid": 117794981021043,
+      "label": 1,
+      "title": "影视寒冬怎么没“冻死”这帮人？【2026爆笑影视综名场面】盘点",
+      "url": "https://www.bilibili.com/video/BV1NUmUzDEew",
+      "tid": 241,
+      "tname": "娱乐杂谈",
+      "pubdate": 1797415325,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 20457232,
+        "name": "一只吐槽圆",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 172641,
+          "like": 6858,
+          "coin": 616
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.039724
+        }
+      }
+    },
+    {
+      "bvid": "BV1oWm2zFEuC",
+      "aid": 117794494612443,
+      "label": 1,
+      "title": "复联5首刷纯主观感受！一场光污染的大型廉价又昂贵的cosplay！",
+      "url": "https://www.bilibili.com/video/BV1oWm2zFEuC",
+      "tid": 182,
+      "tname": "影视杂谈",
+      "pubdate": 1797402294,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 319303007,
+        "name": "王全行",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 174556,
+          "like": 5800,
+          "coin": 956
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.033227
+        }
+      }
+    },
+    {
+      "bvid": "BV1RBUPzkEvb",
+      "aid": 117789276773863,
+      "label": 1,
+      "title": "AI动画已无敌 GPT-6.3 Astra + Higgsfield Kling 4.5",
+      "url": "https://www.bilibili.com/video/BV1RBUPzkEvb",
+      "tid": 17,
+      "tname": "单机游戏",
+      "pubdate": 1797321977,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 196053,
+        "name": "空空芙铃",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 344545,
+          "like": 17843,
+          "coin": 931
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.051787
+        }
+      }
+    },
+    {
+      "bvid": "BV1QVmmzRED9",
+      "aid": 117793940840309,
+      "label": 1,
+      "title": "【终末地】米米诺首发攻略！物理队踢谁？还能进什么队？技能武器+装备配队+操作思路+基质升级差距+抽取建议！小刻全方位强度养成攻略！明日方舟终末地 怎么获取",
+      "url": "https://www.bilibili.com/video/BV1QVmmzRED9",
+      "tid": 172,
+      "tname": "手机游戏",
+      "pubdate": 1797393900,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 27500557,
+        "name": "梦轩dada",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 164207,
+          "like": 10107,
+          "coin": 2009
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.06155
+        }
+      }
+    },
+    {
+      "bvid": "BV1X6UwzYEMr",
+      "aid": 117786273650767,
+      "label": 1,
+      "title": "x上280万文章，疯狂转发，我看完却有点儿生气….",
+      "url": "https://www.bilibili.com/video/BV1X6UwzYEMr",
+      "tid": 208,
+      "tname": "校园学习",
+      "pubdate": 1797275998,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 348688677,
+        "name": "少许荷西_",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 255848,
+          "like": 10285,
+          "coin": 866
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.0402
+        }
+      }
+    },
+    {
+      "bvid": "BV19bm2zdEJT",
+      "aid": 117794159068078,
+      "label": 1,
+      "title": "\"我想念着你的气息\"",
+      "url": "https://www.bilibili.com/video/BV19bm2zdEJT",
+      "tid": 47,
+      "tname": "同人·手书",
+      "pubdate": 1797396632,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 544962202,
+        "name": "水霓代子想当欢乐企鹅",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 80654,
+          "like": 17351,
+          "coin": 6660
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.215129
+        }
+      }
+    },
+    {
+      "bvid": "BV1o4U3zPE4L",
+      "aid": 117793739572564,
+      "label": 1,
+      "title": "以防你不知道《Let it go》跟女皇简直绝配？！",
+      "url": "https://www.bilibili.com/video/BV1o4U3zPE4L",
+      "tid": 121,
+      "tname": "GMV",
+      "pubdate": 1797390506,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 30502823,
+        "name": "学姐圆",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 176892,
+          "like": 18823,
+          "coin": 2170
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.10641
+        }
+      }
+    },
+    {
+      "bvid": "BV11kUTzqEWr",
+      "aid": 117789679486469,
+      "label": 1,
+      "title": "“趁一切还来得及 去见想见的人”",
+      "url": "https://www.bilibili.com/video/BV11kUTzqEWr",
+      "tid": 183,
+      "tname": "影视剪辑",
+      "pubdate": 1797328051,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3747566206323605,
+        "name": "绣泽之剪",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 99498,
+          "like": 8659,
+          "coin": 896
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.087027
+        }
+      }
+    },
+    {
+      "bvid": "BV1HmC6zyEAG",
+      "aid": 117759312660989,
+      "label": 1,
+      "title": "为了让大家玩到核电站彩蛋，我把空气墙迷宫做进了b站 三角洲99.9%的玩家没有体验过的内容【B站AI创造公开赛】",
+      "url": "https://www.bilibili.com/video/BV1HmC6zyEAG",
+      "tid": 17,
+      "tname": "单机游戏",
+      "pubdate": 1796864980,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 336273011,
+        "name": "157幺伍丌",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 729509,
+          "like": 53909,
+          "coin": 64847
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.073898
+        }
+      }
+    },
+    {
+      "bvid": "BV1RummztECJ",
+      "aid": 117793924059592,
+      "label": 1,
+      "title": "（十二集）兽人变形记之俺是兽人原体",
+      "url": "https://www.bilibili.com/video/BV1RummztECJ",
+      "tid": 47,
+      "tname": "同人·手书",
+      "pubdate": 1797392859,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 254664682,
+        "name": "小卷毛冒",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 89627,
+          "like": 7029,
+          "coin": 1673
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.078425
+        }
+      }
+    },
+    {
+      "bvid": "BV13UCtzxETE",
+      "aid": 117767181179319,
+      "label": 1,
+      "title": "猫尾草的帽子有什么用?【动画】",
+      "url": "https://www.bilibili.com/video/BV13UCtzxETE",
+      "tid": 17,
+      "tname": "单机游戏",
+      "pubdate": 1796984936,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 168094862,
+        "name": "青默ya",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 2803708,
+          "like": 121290,
+          "coin": 2353
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.043261
+        }
+      }
+    },
+    {
+      "bvid": "BV1tKmUzJE3f",
+      "aid": 117795182350688,
+      "label": 1,
+      "title": "补全！升级的全是痛点。海信 27G7S PRO+ 4K双模MiniLED显示器评测",
+      "url": "https://www.bilibili.com/video/BV1tKmUzJE3f",
+      "tid": 95,
+      "tname": "数码",
+      "pubdate": 1797415200,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 941799,
+        "name": "野生的装机宅",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 16115,
+          "like": 1782,
+          "coin": 1074
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.11058
+        }
+      }
+    },
+    {
+      "bvid": "BV1H9m2zzETD",
+      "aid": 117793890566224,
+      "label": 1,
+      "title": "给前额叶换个挡！试试盯住碗口弧线或金色箭头，切换方向",
+      "url": "https://www.bilibili.com/video/BV1H9m2zzETD",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797392231,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 473837611,
+        "name": "新华社",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 324922,
+          "like": 16681,
+          "coin": 726
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.051338
+        }
+      }
+    },
+    {
+      "bvid": "BV1Z1UgzwERV",
+      "aid": 117791709466916,
+      "label": 1,
+      "title": "我超，盒！GPT 6.3 Astra可以通过照片找到拍摄地点",
+      "url": "https://www.bilibili.com/video/BV1Z1UgzwERV",
+      "tid": 233,
+      "tname": "极客DIY",
+      "pubdate": 1797359039,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3546382048692965,
+        "name": "并非吉米",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 230272,
+          "like": 34313,
+          "coin": 1028
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.149011
+        }
+      }
+    },
+    {
+      "bvid": "BV1GgmmzZERR",
+      "aid": 117793907344476,
+      "label": 1,
+      "title": "圣诞礼物大交换！",
+      "url": "https://www.bilibili.com/video/BV1GgmmzZERR",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797408779,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 327757321,
+        "name": "摸鱼事务所",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 161713,
+          "like": 10082,
+          "coin": 3233
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.062345
+        }
+      }
+    },
+    {
+      "bvid": "BV1iCm1z4EaX",
+      "aid": 117794595150606,
+      "label": 1,
+      "title": "听说倒立，眼泪就不会流下来。【戛然而止】",
+      "url": "https://www.bilibili.com/video/BV1iCm1z4EaX",
+      "tid": 138,
+      "tname": "搞笑",
+      "pubdate": 1797415200,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 43611197,
+        "name": "比比老师",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 103690,
+          "like": 7631,
+          "coin": 630
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.073594
+        }
+      }
+    },
+    {
+      "bvid": "BV1gvm2zQEwn",
+      "aid": 117794091828571,
+      "label": 1,
+      "title": "【热门拆解】如何复刻千万播放的洞潜灾难视频？类似于神秘园的视频好做吗？",
+      "url": "https://www.bilibili.com/video/BV1gvm2zQEwn",
+      "tid": 95,
+      "tname": "数码",
+      "pubdate": 1797395498,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 38061207,
+        "name": "Git源宝",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 239690,
+          "like": 9751,
+          "coin": 3222
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.040682
+        }
+      }
+    },
+    {
+      "bvid": "BV1wYCXzCEF6",
+      "aid": 117783807463812,
+      "label": 1,
+      "title": "“哥特式荒诞cult，一场执念与放下共生的黑色闹剧”",
+      "url": "https://www.bilibili.com/video/BV1wYCXzCEF6",
+      "tid": 183,
+      "tname": "影视剪辑",
+      "pubdate": 1797239163,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3494350277314592,
+        "name": "治愈哥CULT",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 606839,
+          "like": 21899,
+          "coin": 539
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.036087
+        }
+      }
+    },
+    {
+      "bvid": "BV17BUKzHE8Y",
+      "aid": 117790451244021,
+      "label": 1,
+      "title": "【JUMP】智驾付费太搞笑了",
+      "url": "https://www.bilibili.com/video/BV17BUKzHE8Y",
+      "tid": 207,
+      "tname": "财经商业",
+      "pubdate": 1797393600,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 651039864,
+        "name": "暴躁的仙人JUMP",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 231242,
+          "like": 8356,
+          "coin": 1718
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.036135
+        }
+      }
+    },
+    {
+      "bvid": "BV1BLUNz7Ejk",
+      "aid": 117789142553006,
+      "label": 1,
+      "title": "旅行者：“女皇陛下，我可以叫你妈咪吗”？！！",
+      "url": "https://www.bilibili.com/video/BV1BLUNz7Ejk",
+      "tid": 25,
+      "tname": "MMD·3D",
+      "pubdate": 1797393600,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 7435683,
+        "name": "葉月Mashiro灬",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 122311,
+          "like": 14834,
+          "coin": 604
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.121281
+        }
+      }
+    },
+    {
+      "bvid": "BV19gmmzoET2",
+      "aid": 117793907285328,
+      "label": 1,
+      "title": "哪些新干员可以战胜未许之地的BOSS？【明日方舟】",
+      "url": "https://www.bilibili.com/video/BV19gmmzoET2",
+      "tid": 172,
+      "tname": "手机游戏",
+      "pubdate": 1797392700,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 12073864,
+        "name": "-碱式碳酸咸鱼-",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 167700,
+          "like": 14279,
+          "coin": 747
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.085146
+        }
+      }
+    },
+    {
+      "bvid": "BV12PmUzDE1K",
+      "aid": 117795199190209,
+      "label": 1,
+      "title": "“据说女皇陛下因此再也不吃冰淇淋了”",
+      "url": "https://www.bilibili.com/video/BV12PmUzDE1K",
+      "tid": 47,
+      "tname": "同人·手书",
+      "pubdate": 1797415200,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 12115115,
+        "name": "黎落千夜",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 55726,
+          "like": 9195,
+          "coin": 2740
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.165004
+        }
+      }
+    },
+    {
+      "bvid": "BV1uEmmzpEJ7",
+      "aid": 117795769615528,
+      "label": 1,
+      "title": "人这一生，究竟要割舍多少自己，才算长大？【明日方舟】",
+      "url": "https://www.bilibili.com/video/BV1uEmmzpEJ7",
+      "tid": 172,
+      "tname": "手机游戏",
+      "pubdate": 1797421072,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 755824,
+        "name": "杨颜同学",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 47576,
+          "like": 5956,
+          "coin": 1413
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.125189
+        }
+      }
+    },
+    {
+      "bvid": "BV1r8CXzyEVX",
+      "aid": 117783773842038,
+      "label": 1,
+      "title": "“2ch最恶劣的殿堂级恐怖帖：子取箱（又名，小鸟箱）”“印染厂连续诡异事件：人三鬼四”“新发怪事，小小言事件”",
+      "url": "https://www.bilibili.com/video/BV1r8CXzyEVX",
+      "tid": 228,
+      "tname": "人文历史",
+      "pubdate": 1797393600,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3493127314737312,
+        "name": "鲶鱼夜话",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 81767,
+          "like": 4924,
+          "coin": 1372
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.06022
+        }
+      }
+    },
+    {
+      "bvid": "BV1CgmUz2EZ8",
+      "aid": 117795132081638,
+      "label": 1,
+      "title": "这才是！速趴赛亚人",
+      "url": "https://www.bilibili.com/video/BV1CgmUz2EZ8",
+      "tid": 25,
+      "tname": "MMD·3D",
+      "pubdate": 1797411399,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3691007608621812,
+        "name": "小王不AI干正事",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 61453,
+          "like": 5265,
+          "coin": 1617
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.085675
+        }
+      }
+    },
+    {
+      "bvid": "BV1eBCjzYEyg",
+      "aid": 117761292372455,
+      "label": 1,
+      "title": "《如何成为百万博主》",
+      "url": "https://www.bilibili.com/video/BV1eBCjzYEyg",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1796979600,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 594136614,
+        "name": "芮予猪猪",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 621496,
+          "like": 90789,
+          "coin": 4109
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.146081
+        }
+      }
+    },
+    {
+      "bvid": "BV1h2CUz7Ewh",
+      "aid": 117781727027193,
+      "label": 1,
+      "title": "纳尼？哇噜哇秃噜西哒？So嘎🤓呜呜😭救命啊🤓救救我呀😭",
+      "url": "https://www.bilibili.com/video/BV1h2CUz7Ewh",
+      "tid": 138,
+      "tname": "搞笑",
+      "pubdate": 1797206790,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3494373119494284,
+        "name": "劳大不吃肘击",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 204414,
+          "like": 24312,
+          "coin": 571
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.118935
+        }
+      }
+    },
+    {
+      "bvid": "BV1qSC1zUEWn",
+      "aid": 117779294458217,
+      "label": 1,
+      "title": "灭霸只是多夹了一个鸡块，却被石螺母小丑说是重大违纪",
+      "url": "https://www.bilibili.com/video/BV1qSC1zUEWn",
+      "tid": 138,
+      "tname": "搞笑",
+      "pubdate": 1797169535,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 455636697,
+        "name": "网友黄顺船",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 981826,
+          "like": 56776,
+          "coin": 587
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.057827
+        }
+      }
+    },
+    {
+      "bvid": "BV1eeU3zbELx",
+      "aid": 117793320081896,
+      "label": 1,
+      "title": "对不起，我发梦奇视频有罪",
+      "url": "https://www.bilibili.com/video/BV1eeU3zbELx",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797383947,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 5690066,
+        "name": "爱鸽manaka",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 145227,
+          "like": 16049,
+          "coin": 3245
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.11051
+        }
+      }
+    },
+    {
+      "bvid": "BV1BymmzvEBn",
+      "aid": 117795484536881,
+      "label": 1,
+      "title": "电脑折成两半，能做的事反而变多了？｜华为MateBook Fold S 上手体验",
+      "url": "https://www.bilibili.com/video/BV1BymmzvEBn",
+      "tid": 95,
+      "tname": "数码",
+      "pubdate": 1797417971,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1428110495,
+        "name": "妮可厅长",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 61597,
+          "like": 6298,
+          "coin": 2563
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.102245
+        }
+      }
+    },
+    {
+      "bvid": "BV1ADm2zrERj",
+      "aid": 117793856953269,
+      "label": 1,
+      "title": "我干脆在这里选择了追逐战 | HUENINGKAI's Countless Friends 🌊 特别篇 EP.2",
+      "url": "https://www.bilibili.com/video/BV1ADm2zrERj",
+      "tid": 137,
+      "tname": "明星综合",
+      "pubdate": 1797422400,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3493085912763265,
+        "name": "TXT_OFFICIAL",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 66053,
+          "like": 6177,
+          "coin": 2756
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.093516
+        }
+      }
+    },
+    {
+      "bvid": "BV1oNmmzcEAC",
+      "aid": 117793974394519,
+      "label": 1,
+      "title": "如何不破坏标本看清4亿年的演化？她们完成了白鱀豚的“数字重生”！",
+      "url": "https://www.bilibili.com/video/BV1oNmmzcEAC",
+      "tid": 201,
+      "tname": "科学科普",
+      "pubdate": 1797417000,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 475443398,
+        "name": "黑毛羊驼",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 121584,
+          "like": 9729,
+          "coin": 727
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.080019
+        }
+      }
+    },
+    {
+      "bvid": "BV1hem2zpEbJ",
+      "aid": 117794041561112,
+      "label": 1,
+      "title": "这不叫化妆，叫乔装！",
+      "url": "https://www.bilibili.com/video/BV1hem2zpEbJ",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797419100,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 259333,
+        "name": "矮乐多Aliga",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 63724,
+          "like": 4578,
+          "coin": 553
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.071841
+        }
+      }
+    },
+    {
+      "bvid": "BV1FiCRzJE89",
+      "aid": 117784612769365,
+      "label": 1,
+      "title": "星河追梦，心向远方，以满腔热忱，铸山河荣光（作者：李雅浩）",
+      "url": "https://www.bilibili.com/video/BV1FiCRzJE89",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797291000,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1533073647,
+        "name": "中部空军",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 199984,
+          "like": 42145,
+          "coin": 3509
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.210742
+        }
+      }
+    },
+    {
+      "bvid": "BV1ASCJzXEbc",
+      "aid": 117763557299654,
+      "label": 1,
+      "title": "敢字正腔圆地唱空耳？你滴胆子真是肥嘟嘟的！",
+      "url": "https://www.bilibili.com/video/BV1ASCJzXEbc",
+      "tid": 31,
+      "tname": "翻唱",
+      "pubdate": 1796988600,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 690545051,
+        "name": "吹拉弹唱慕星银",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 236351,
+          "like": 16365,
+          "coin": 2785
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.06924
+        }
+      }
+    },
+    {
+      "bvid": "BV1MZUKzBETk",
+      "aid": 117790166030972,
+      "label": 1,
+      "title": "ChatGPT 也可能会犯错",
+      "url": "https://www.bilibili.com/video/BV1MZUKzBETk",
+      "tid": 162,
+      "tname": "绘画",
+      "pubdate": 1797335436,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 474726780,
+        "name": "卡斯蒂利亚的骑士",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 146015,
+          "like": 19025,
+          "coin": 5054
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.130295
+        }
+      }
+    },
+    {
+      "bvid": "BV1QDUKzGEmt",
+      "aid": 117790048522532,
+      "label": 1,
+      "title": "落入lpl魔宗的lck圣女薇薇（一）",
+      "url": "https://www.bilibili.com/video/BV1QDUKzGEmt",
+      "tid": 242,
+      "tname": "娱乐粉丝创作",
+      "pubdate": 1797333766,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 630324479,
+        "name": "麻薯奶昔",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 106319,
+          "like": 4615,
+          "coin": 1324
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.043407
+        }
+      }
+    },
+    {
+      "bvid": "BV1PkUNzZEMx",
+      "aid": 117788907935090,
+      "label": 1,
+      "title": "DLsite再见，我还是更适合鲸鱼天堂",
+      "url": "https://www.bilibili.com/video/BV1PkUNzZEMx",
+      "tid": 257,
+      "tname": "配音",
+      "pubdate": 1797328800,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1398337493,
+        "name": "鲸鱼娘西丝特official",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 230098,
+          "like": 15288,
+          "coin": 508
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.066441
+        }
+      }
+    },
+    {
+      "bvid": "BV1CvmSzEEo2",
+      "aid": 117796692302112,
+      "label": 1,
+      "title": "假如你今天在老年科上班",
+      "url": "https://www.bilibili.com/video/BV1CvmSzEEo2",
+      "tid": 208,
+      "tname": "校园学习",
+      "pubdate": 1797435238,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 111047096,
+        "name": "Ryuvanha",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 32130,
+          "like": 4197,
+          "coin": 730
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.130626
+        }
+      }
+    },
+    {
+      "bvid": "BV17PUgzcE6m",
+      "aid": 117792162453771,
+      "label": 1,
+      "title": "【塔河挂机】未许之地 有塔河就能抄的摆完挂机/低配速通攻略 UR8 UREX8突袭",
+      "url": "https://www.bilibili.com/video/BV17PUgzcE6m",
+      "tid": 172,
+      "tname": "手机游戏",
+      "pubdate": 1797365839,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1512373778,
+        "name": "我好长一管血条呢",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 200590,
+          "like": 2385,
+          "coin": 1265
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.01189
+        }
+      }
+    },
+    {
+      "bvid": "BV1SZUMzLES8",
+      "aid": 117791071933838,
+      "label": 1,
+      "title": "耻辱溃败！放弃防守！76人崩盘责任到底在谁？",
+      "url": "https://www.bilibili.com/video/BV1SZUMzLES8",
+      "tid": 235,
+      "tname": "篮球",
+      "pubdate": 1797349588,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1660008675,
+        "name": "业余球探刀先生",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 308493,
+          "like": 6922,
+          "coin": 669
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.022438
+        }
+      }
+    },
+    {
+      "bvid": "BV1aMyPzbEh8",
+      "aid": 117772499553214,
+      "label": 1,
+      "title": "悟空：我留下的证据【AI全民制作人】",
+      "url": "https://www.bilibili.com/video/BV1aMyPzbEh8",
+      "tid": 168,
+      "tname": "国产原创相关",
+      "pubdate": 1797065993,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 2024064446,
+        "name": "动漫夯大力",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 5577650,
+          "like": 269644,
+          "coin": 17849
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.048344
+        }
+      }
+    },
+    {
+      "bvid": "BV1DgCXztEy2",
+      "aid": 117783991944668,
+      "label": 1,
+      "title": "网红零食避雷第一弹！",
+      "url": "https://www.bilibili.com/video/BV1DgCXztEy2",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797241574,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 29583105,
+        "name": "可乐很真实-",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 227296,
+          "like": 13504,
+          "coin": 571
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.059412
+        }
+      }
+    },
+    {
+      "bvid": "BV1znU3zME94",
+      "aid": 117793538180737,
+      "label": 1,
+      "title": "养了一只新的小肥鱼",
+      "url": "https://www.bilibili.com/video/BV1znU3zME94",
+      "tid": 218,
+      "tname": "喵星人",
+      "pubdate": 1797386898,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3747582195011300,
+        "name": "Yukyra",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 147644,
+          "like": 20070,
+          "coin": 691
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.135935
+        }
+      }
+    },
+    {
+      "bvid": "BV14Fm2z1ExS",
+      "aid": 117794746139865,
+      "label": 1,
+      "title": "雷鸣山赤身求生100天(20) 寒雨捶藤丝，徒手造前路；两昼夜虚盼，空拾一场喜 。",
+      "url": "https://www.bilibili.com/video/BV14Fm2z1ExS",
+      "tid": 250,
+      "tname": "出行",
+      "pubdate": 1797411900,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3493141581662406,
+        "name": "户外胡三浪",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 67208,
+          "like": 7288,
+          "coin": 6814
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.108439
+        }
+      }
+    },
+    {
+      "bvid": "BV1cjyTzDEpL",
+      "aid": 117774462485804,
+      "label": 1,
+      "title": "骆宾王：七岁我写诗向天歌，五十岁我提笔问天下【完整版】",
+      "url": "https://www.bilibili.com/video/BV1cjyTzDEpL",
+      "tid": 228,
+      "tname": "人文历史",
+      "pubdate": 1797415200,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 11125629,
+        "name": "子非秋月",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 78355,
+          "like": 7471,
+          "coin": 699
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.095348
+        }
+      }
+    },
+    {
+      "bvid": "BV1Gam2z9Eua",
+      "aid": 117794058280530,
+      "label": 1,
+      "title": "无限Token，让 Deepseek 指挥 Astra 6.3 做游戏  · 龙骑士大赛第一期",
+      "url": "https://www.bilibili.com/video/BV1Gam2z9Eua",
+      "tid": 17,
+      "tname": "单机游戏",
+      "pubdate": 1797394798,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 6878999,
+        "name": "盒子姬",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 66370,
+          "like": 3397,
+          "coin": 2307
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.051183
+        }
+      }
+    },
+    {
+      "bvid": "BV18om1zmEcZ",
+      "aid": 117794712591357,
+      "label": 1,
+      "title": "室友打鼾吵到我和梁圣相亲相爱了！【人和肥鱼】【AI演绎小剧场】",
+      "url": "https://www.bilibili.com/video/BV18om1zmEcZ",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797415200,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3069153,
+        "name": "双叶吸咖喱",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 53979,
+          "like": 8663,
+          "coin": 1492
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.160488
+        }
+      }
+    },
+    {
+      "bvid": "BV1Vtm2z4EKn",
+      "aid": 117794108608127,
+      "label": 1,
+      "title": "期末考试只剩7天，如何用AI给自己安排一个专属复习搭子？",
+      "url": "https://www.bilibili.com/video/BV1Vtm2z4EKn",
+      "tid": 208,
+      "tname": "校园学习",
+      "pubdate": 1797401208,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 382853747,
+        "name": "北航90后副教授何静",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 152596,
+          "like": 10230,
+          "coin": 5050
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.06704
+        }
+      }
+    },
+    {
+      "bvid": "BV1FJmUzrE5V",
+      "aid": 117795367028306,
+      "label": 1,
+      "title": "闯关东吃饭故事，第二集来到了……",
+      "url": "https://www.bilibili.com/video/BV1FJmUzrE5V",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797415200,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 39627524,
+        "name": "食贫道",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 128687,
+          "like": 9419,
+          "coin": 503
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.073193
+        }
+      }
+    },
+    {
+      "bvid": "BV1tWUgz7Eor",
+      "aid": 117792011524953,
+      "label": 1,
+      "title": "你的外卖",
+      "url": "https://www.bilibili.com/video/BV1tWUgz7Eor",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797375600,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 485306286,
+        "name": "金牌厨师张",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 109219,
+          "like": 7754,
+          "coin": 2683
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.070995
+        }
+      }
+    },
+    {
+      "bvid": "BV1FHU3zBEnm",
+      "aid": 117793722802101,
+      "label": 1,
+      "title": "骨折时隔大半年终于能脱拐走路了，这段时间经历太多痛苦总算是熬过来了",
+      "url": "https://www.bilibili.com/video/BV1FHU3zBEnm",
+      "tid": 250,
+      "tname": "出行",
+      "pubdate": 1797415200,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 548196587,
+        "name": "床哥乡村美食记",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 75929,
+          "like": 7266,
+          "coin": 3850
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.095695
+        }
+      }
+    },
+    {
+      "bvid": "BV1TXCtzXEdD",
+      "aid": 117767063735082,
+      "label": 1,
+      "title": "哈哈哈，每次看到这个还是忍不住笑…",
+      "url": "https://www.bilibili.com/video/BV1TXCtzXEdD",
+      "tid": 172,
+      "tname": "手机游戏",
+      "pubdate": 1797390000,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3546814468852001,
+        "name": "嘉音官方",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 244050,
+          "like": 51701,
+          "coin": 3387
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.211846
+        }
+      }
+    },
+    {
+      "bvid": "BV19Dmmz8Eo2",
+      "aid": 117795417300240,
+      "label": 1,
+      "title": "全网首发《海屿你》活司凤版⚡绝对的活凤，由此而生的音乐，教会你爱的是⚡【虎天帝の小曲】",
+      "url": "https://www.bilibili.com/video/BV19Dmmz8Eo2",
+      "tid": 24,
+      "tname": "MAD·AMV",
+      "pubdate": 1797415485,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 517743189,
+        "name": "BLUE屿蓝",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 32487,
+          "like": 4155,
+          "coin": 1040
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.127897
+        }
+      }
+    },
+    {
+      "bvid": "BV13jC1z3Efb",
+      "aid": 117777851482513,
+      "label": 1,
+      "title": "冷知识：这是世界上最强的AI（gpt 6.3 astra测评）",
+      "url": "https://www.bilibili.com/video/BV13jC1z3Efb",
+      "tid": 130,
+      "tname": "音乐综合",
+      "pubdate": 1797147559,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3747560994900534,
+        "name": "喵了个猫了个咪了个猫",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 516493,
+          "like": 13530,
+          "coin": 3425
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.026196
+        }
+      }
+    },
+    {
+      "bvid": "BV1NgyuzYEQZ",
+      "aid": 117775704000923,
+      "label": 1,
+      "title": "GPT-6.3 Astra 通关MC（用时1小时13分钟）",
+      "url": "https://www.bilibili.com/video/BV1NgyuzYEQZ",
+      "tid": 17,
+      "tname": "单机游戏",
+      "pubdate": 1797114942,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3747568697740430,
+        "name": "zork2",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 206024,
+          "like": 6469,
+          "coin": 641
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.031399
+        }
+      }
+    },
+    {
+      "bvid": "BV1hvC9zcEYC",
+      "aid": 117785015426865,
+      "label": 1,
+      "title": "制度红线屡被突破 学生实习怎就成了各方分食的“唐僧肉”",
+      "url": "https://www.bilibili.com/video/BV1hvC9zcEYC",
+      "tid": 205,
+      "tname": "社会",
+      "pubdate": 1797256809,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 701504969,
+        "name": "闪电新闻",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 235190,
+          "like": 24332,
+          "coin": 766
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.103457
+        }
+      }
+    },
+    {
+      "bvid": "BV1kUUTzYExw",
+      "aid": 117789612377435,
+      "label": 1,
+      "title": "我发现了竖式的隐藏用法！",
+      "url": "https://www.bilibili.com/video/BV1kUUTzYExw",
+      "tid": 208,
+      "tname": "校园学习",
+      "pubdate": 1797326979,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 485399719,
+        "name": "赖哥拿捏数学",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 242178,
+          "like": 20904,
+          "coin": 586
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.086317
+        }
+      }
+    },
+    {
+      "bvid": "BV1zLm2zvE2K",
+      "aid": 117794511324331,
+      "label": 1,
+      "title": "废废已废废「废别」/弗雷尔卓德伤感音乐",
+      "url": "https://www.bilibili.com/video/BV1zLm2zvE2K",
+      "tid": 26,
+      "tname": "音MAD",
+      "pubdate": 1797402175,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1131534625,
+        "name": "我叫小白李",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 49134,
+          "like": 8854,
+          "coin": 636
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.180201
+        }
+      }
+    },
+    {
+      "bvid": "BV1iJUTzpEc6",
+      "aid": 117789998190294,
+      "label": 1,
+      "title": "开门，博士",
+      "url": "https://www.bilibili.com/video/BV1iJUTzpEc6",
+      "tid": 172,
+      "tname": "手机游戏",
+      "pubdate": 1797332966,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 359504240,
+        "name": "箱之庭",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 93247,
+          "like": 7997,
+          "coin": 893
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.085761
+        }
+      }
+    },
+    {
+      "bvid": "BV1rjmUzkEDu",
+      "aid": 117795333414864,
+      "label": 1,
+      "title": "带越南女生回老家！第一次到中国北方，她竟没见过秋天？",
+      "url": "https://www.bilibili.com/video/BV1rjmUzkEDu",
+      "tid": 250,
+      "tname": "出行",
+      "pubdate": 1797414738,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3546666542041956,
+        "name": "汀哥主要怕麻烦",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 60522,
+          "like": 4399,
+          "coin": 3075
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.072684
+        }
+      }
+    },
+    {
+      "bvid": "BV1QXUMzUES2",
+      "aid": 117790853831558,
+      "label": 1,
+      "title": "华硕突然预热下一代显卡：会是RTX60系吗？显卡日报12月16日",
+      "url": "https://www.bilibili.com/video/BV1QXUMzUES2",
+      "tid": 95,
+      "tname": "数码",
+      "pubdate": 1797346800,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 22697887,
+        "name": "芝士华莱士",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 290382,
+          "like": 12492,
+          "coin": 1884
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.043019
+        }
+      }
+    },
+    {
+      "bvid": "BV17smUzTEwR",
+      "aid": 117795249456478,
+      "label": 1,
+      "title": "🍘 迷 幻 蜜 饼 🍄",
+      "url": "https://www.bilibili.com/video/BV17smUzTEwR",
+      "tid": 47,
+      "tname": "同人·手书",
+      "pubdate": 1797413123,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3546834519722226,
+        "name": "快嘴摩卡酱",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 51991,
+          "like": 6696,
+          "coin": 1050
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.128792
+        }
+      }
+    },
+    {
+      "bvid": "BV1JWU3zTEvL",
+      "aid": 117793706087756,
+      "label": 1,
+      "title": "【原神】0命冰神值得抽吗？双模组怎么玩？安娜丝塔保姆级攻略！原神7.3 卡池配队武器圣遗物攻略及抽取建议！技能 专武 培养材料！",
+      "url": "https://www.bilibili.com/video/BV1JWU3zTEvL",
+      "tid": 172,
+      "tname": "手机游戏",
+      "pubdate": 1797389977,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 27500557,
+        "name": "梦轩dada",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 179050,
+          "like": 3947,
+          "coin": 954
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.022044
+        }
+      }
+    },
+    {
+      "bvid": "BV1wuUTzcEaM",
+      "aid": 117789847258101,
+      "label": 1,
+      "title": "“别当galgame玩啊混蛋！”",
+      "url": "https://www.bilibili.com/video/BV1wuUTzcEaM",
+      "tid": 47,
+      "tname": "同人·手书",
+      "pubdate": 1797330934,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 124735327,
+        "name": "-柠萌菌-",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 179699,
+          "like": 11916,
+          "coin": 895
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.066311
+        }
+      }
+    },
+    {
+      "bvid": "BV1bAmUzHEzu",
+      "aid": 117795551449398,
+      "label": 1,
+      "title": "【速凌】不是你跟我说老太夹着曼德尔超算在总裁办事儿呢？",
+      "url": "https://www.bilibili.com/video/BV1bAmUzHEzu",
+      "tid": 17,
+      "tname": "单机游戏",
+      "pubdate": 1797422588,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3546875066059052,
+        "name": "高司令-速凌电竞",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 78197,
+          "like": 6037,
+          "coin": 564
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.077202
+        }
+      }
+    },
+    {
+      "bvid": "BV1njmUzkEvc",
+      "aid": 117795333342230,
+      "label": 1,
+      "title": "⚡90秒速通2026热梗⚡",
+      "url": "https://www.bilibili.com/video/BV1njmUzkEvc",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797414401,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3494370223327232,
+        "name": "万能的淘宝",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 155797,
+          "like": 17445,
+          "coin": 5129
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.111973
+        }
+      }
+    },
+    {
+      "bvid": "BV1GAUKzLEmg",
+      "aid": 117788622458101,
+      "label": 1,
+      "title": "法师打不动布甲鞋？真有城墙！",
+      "url": "https://www.bilibili.com/video/BV1GAUKzLEmg",
+      "tid": 65,
+      "tname": "网络游戏",
+      "pubdate": 1797312215,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 30879313,
+        "name": "直面泰山",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 315865,
+          "like": 13456,
+          "coin": 1554
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.0426
+        }
+      }
+    },
+    {
+      "bvid": "BV1ybmmzyEec",
+      "aid": 117795853442788,
+      "label": 1,
+      "title": "【第三期】怎么又是你们三个神入？",
+      "url": "https://www.bilibili.com/video/BV1ybmmzyEec",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797422383,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 287880381,
+        "name": "WatchTheWorldBur",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 31794,
+          "like": 4094,
+          "coin": 1896
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.128766
+        }
+      }
+    },
+    {
+      "bvid": "BV1fHyTz7Ed7",
+      "aid": 117774479458738,
+      "label": 1,
+      "title": "【00猪】灯光专注力测试第三期 | 眼部检查 | 摘美瞳 | 灯光涂脸",
+      "url": "https://www.bilibili.com/video/BV1fHyTz7Ed7",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797345000,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1749095418,
+        "name": "小0觉觉猪",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 54120,
+          "like": 2722,
+          "coin": 1058
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.050296
+        }
+      }
+    },
+    {
+      "bvid": "BV1nGm2zqEni",
+      "aid": 117794343489440,
+      "label": 1,
+      "title": "我画的 《原神》达妮卡预告 动画部分！！！",
+      "url": "https://www.bilibili.com/video/BV1nGm2zqEni",
+      "tid": 47,
+      "tname": "同人·手书",
+      "pubdate": 1797399265,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 11912132,
+        "name": "旋风博文",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 136040,
+          "like": 25644,
+          "coin": 2461
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.188503
+        }
+      }
+    },
+    {
+      "bvid": "BV17nm2zwEVy",
+      "aid": 117794460927338,
+      "label": 1,
+      "title": "【明日方舟终末地】免费物理补强？萌新必组！米米诺上手攻略一图流 含技能解析 武器装备 配队推荐",
+      "url": "https://www.bilibili.com/video/BV17nm2zwEVy",
+      "tid": 17,
+      "tname": "单机游戏",
+      "pubdate": 1797401404,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 239384911,
+        "name": "春风满马",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 82580,
+          "like": 7638,
+          "coin": 614
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.092492
+        }
+      }
+    },
+    {
+      "bvid": "BV1s2m2z5EvQ",
+      "aid": 117794175780413,
+      "label": 1,
+      "title": "兄♂弟♂合体！圣斯基 天元突破红莲螺岩 Q版红莲螺岩 拼装模型【评头论足】",
+      "url": "https://www.bilibili.com/video/BV1s2m2z5EvQ",
+      "tid": 210,
+      "tname": "模玩·周边",
+      "pubdate": 1797415200,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 2029306,
+        "name": "-评头论足-",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 70674,
+          "like": 4361,
+          "coin": 639
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.061706
+        }
+      }
+    },
+    {
+      "bvid": "BV1iCm1z4EzP",
+      "aid": 117794595149287,
+      "label": 1,
+      "title": "套着“中医”外壳的贴剂，真的安全有效吗？",
+      "url": "https://www.bilibili.com/video/BV1iCm1z4EzP",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797411600,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 347667464,
+        "name": "老爸评测",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 41884,
+          "like": 4407,
+          "coin": 572
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.105219
+        }
+      }
+    },
+    {
+      "bvid": "BV1K3mDzRE4s",
+      "aid": 117796021345847,
+      "label": 1,
+      "title": "逛逛珠海航展",
+      "url": "https://www.bilibili.com/video/BV1K3mDzRE4s",
+      "tid": 232,
+      "tname": "科工机械",
+      "pubdate": 1797425067,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1276787,
+        "name": "稚嫩的魔法师",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 31429,
+          "like": 2793,
+          "coin": 1127
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.088867
+        }
+      }
+    },
+    {
+      "bvid": "BV13VmmzdEqk",
+      "aid": 117793940899462,
+      "label": 1,
+      "title": "【原神】致无垢的黎明/临别赠礼/自走棋/第七章第七幕/至冬魔神任务/原神7.3",
+      "url": "https://www.bilibili.com/video/BV13VmmzdEqk",
+      "tid": 65,
+      "tname": "网络游戏",
+      "pubdate": 1797393350,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 431073645,
+        "name": "你的影月月",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 151686,
+          "like": 6897,
+          "coin": 1113
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.045469
+        }
+      }
+    },
+    {
+      "bvid": "BV13zmUzoEpm",
+      "aid": 117794880360789,
+      "label": 1,
+      "title": "迄今为止 你还有什么不满意的（语气温柔.jpg）",
+      "url": "https://www.bilibili.com/video/BV13zmUzoEpm",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797407366,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 9155451,
+        "name": "六度无极",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 46664,
+          "like": 4300,
+          "coin": 3813
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.092148
+        }
+      }
+    },
+    {
+      "bvid": "BV1zvCXz3E7V",
+      "aid": 117783723509164,
+      "label": 1,
+      "title": "学校食堂常见饭菜实力排行",
+      "url": "https://www.bilibili.com/video/BV1zvCXz3E7V",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797237285,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 436368347,
+        "name": "东方日出哇",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 508733,
+          "like": 23770,
+          "coin": 520
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.046724
+        }
+      }
+    },
+    {
+      "bvid": "BV1RhU3zhEjH",
+      "aid": 117793689240962,
+      "label": 1,
+      "title": "潜兵神九门：破盾器",
+      "url": "https://www.bilibili.com/video/BV1RhU3zhEjH",
+      "tid": 17,
+      "tname": "单机游戏",
+      "pubdate": 1797389591,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 23458920,
+        "name": "Nemo龙井",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 159370,
+          "like": 7442,
+          "coin": 736
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.046696
+        }
+      }
+    },
+    {
+      "bvid": "BV186U3zsExB",
+      "aid": 117793252967528,
+      "label": 1,
+      "title": "【毁灭博士】万物终湮",
+      "url": "https://www.bilibili.com/video/BV186U3zsExB",
+      "tid": 24,
+      "tname": "MAD·AMV",
+      "pubdate": 1797397200,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1182874343,
+        "name": "望穿秋水145",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 154890,
+          "like": 10780,
+          "coin": 2168
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.069598
+        }
+      }
+    },
+    {
+      "bvid": "BV19UCRzgEv9",
+      "aid": 117784210115715,
+      "label": 1,
+      "title": "假如一天里，只能用四款app的话…",
+      "url": "https://www.bilibili.com/video/BV19UCRzgEv9",
+      "tid": 172,
+      "tname": "手机游戏",
+      "pubdate": 1797300000,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 104853743,
+        "name": "忘川又下饭啦",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 335795,
+          "like": 9660,
+          "coin": 1159
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.028768
+        }
+      }
+    },
+    {
+      "bvid": "BV1fGC7zgEoQ",
+      "aid": 117761258954695,
+      "label": 1,
+      "title": "2026年度PDD必吃！！都是心尖尖上爱吃！",
+      "url": "https://www.bilibili.com/video/BV1fGC7zgEoQ",
+      "tid": 213,
+      "tname": "美食测评",
+      "pubdate": 1796979600,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 17063898,
+        "name": "村头在逃公主o",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 667832,
+          "like": 28636,
+          "coin": 764
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.042879
+        }
+      }
+    },
+    {
+      "bvid": "BV1RqUPzVEdo",
+      "aid": 117789293543604,
+      "label": 1,
+      "title": "每年一次的诺贝尔晚宴，我一分钱没给就走了！？",
+      "url": "https://www.bilibili.com/video/BV1RqUPzVEdo",
+      "tid": 213,
+      "tname": "美食测评",
+      "pubdate": 1797413400,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 337521240,
+        "name": "记录生活的蛋黄派",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 84593,
+          "like": 8082,
+          "coin": 890
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.09554
+        }
+      }
+    },
+    {
+      "bvid": "BV1eYU3zFEmD",
+      "aid": 117793672404538,
+      "label": 1,
+      "title": "史大厨私房菜，有没有大厨来品一品？",
+      "url": "https://www.bilibili.com/video/BV1eYU3zFEmD",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797391800,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3546619609876957,
+        "name": "王师傅の日记",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 125534,
+          "like": 7471,
+          "coin": 4151
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.059514
+        }
+      }
+    },
+    {
+      "bvid": "BV1EuCLzeEAk",
+      "aid": 117760453509420,
+      "label": 1,
+      "title": "东京的大佛，和想象中不太一样",
+      "url": "https://www.bilibili.com/video/BV1EuCLzeEAk",
+      "tid": 250,
+      "tname": "出行",
+      "pubdate": 1796904000,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3546593615678027,
+        "name": "安田现象_official",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 317887,
+          "like": 81875,
+          "coin": 3853
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.25756
+        }
+      }
+    },
+    {
+      "bvid": "BV1yuU3z1E97",
+      "aid": 117793588512046,
+      "label": 1,
+      "title": "BESTie《연애의 조건 (LOVE OPTIONS)》百万豪装录音棚大声听",
+      "url": "https://www.bilibili.com/video/BV1yuU3z1E97",
+      "tid": 130,
+      "tname": "音乐综合",
+      "pubdate": 1797418320,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3493093607213343,
+        "name": "JLRS-LeoFM",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 40408,
+          "like": 3293,
+          "coin": 581
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.081494
+        }
+      }
+    },
+    {
+      "bvid": "BV1GQUMznE1L",
+      "aid": 117790870675308,
+      "label": 1,
+      "title": "★瓦禧日常★Let's go，出发咯~",
+      "url": "https://www.bilibili.com/video/BV1GQUMznE1L",
+      "tid": 171,
+      "tname": "电子竞技",
+      "pubdate": 1797400800,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3546557934733791,
+        "name": "XLG电竞俱乐部",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 125635,
+          "like": 6206,
+          "coin": 621
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.049397
+        }
+      }
+    },
+    {
+      "bvid": "BV1Fdm2zMEdb",
+      "aid": 117793873723459,
+      "label": 1,
+      "title": "人民币国际化的黄金窗口期",
+      "url": "https://www.bilibili.com/video/BV1Fdm2zMEdb",
+      "tid": 124,
+      "tname": "社科·法律·心理",
+      "pubdate": 1797415200,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3546715770588065,
+        "name": "内部看美国",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 56322,
+          "like": 4984,
+          "coin": 1095
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.088491
+        }
+      }
+    },
+    {
+      "bvid": "BV1zJUuzcEyQ",
+      "aid": 117790769944027,
+      "label": 1,
+      "title": "玩完《GTA6》，我开始怀疑现实世界的真实性",
+      "url": "https://www.bilibili.com/video/BV1zJUuzcEyQ",
+      "tid": 231,
+      "tname": "计算机技术",
+      "pubdate": 1797345568,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 49746395,
+        "name": "GenJi是真想教会你",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 146335,
+          "like": 7762,
+          "coin": 1408
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.053043
+        }
+      }
+    },
+    {
+      "bvid": "BV1HqC1zoEAT",
+      "aid": 117779697042522,
+      "label": 1,
+      "title": "全网爆火IP做单机！《穿越火线:潜伏》真的行吗？",
+      "url": "https://www.bilibili.com/video/BV1HqC1zoEAT",
+      "tid": 17,
+      "tname": "单机游戏",
+      "pubdate": 1797242700,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 7946432,
+        "name": "利维坦mY",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 330159,
+          "like": 24660,
+          "coin": 654
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.074691
+        }
+      }
+    },
+    {
+      "bvid": "BV1GXyKzTED4",
+      "aid": 117774730921335,
+      "label": 1,
+      "title": "ASMR 当单删我三年的好朋友来写真馆找我化生日妆（现实中的后会友期）断崖式友情还能破镜重圆吗?",
+      "url": "https://www.bilibili.com/video/BV1GXyKzTED4",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797100168,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1074547303,
+        "name": "乌乌Woozzz",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 390266,
+          "like": 26866,
+          "coin": 2613
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.06884
+        }
+      }
+    },
+    {
+      "bvid": "BV18YUTzCEe3",
+      "aid": 117789578757010,
+      "label": 1,
+      "title": "康康炸串串 香迷糊了过瘾",
+      "url": "https://www.bilibili.com/video/BV18YUTzCEe3",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797327156,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3546662546967106,
+        "name": "李大厨教做菜",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 136664,
+          "like": 13013,
+          "coin": 564
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.095219
+        }
+      }
+    },
+    {
+      "bvid": "BV12vUNzeEqE",
+      "aid": 117788723186029,
+      "label": 1,
+      "title": "根本没有这样的艺考05",
+      "url": "https://www.bilibili.com/video/BV12vUNzeEqE",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797313880,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1029160345,
+        "name": "Mr-Ferret",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 349457,
+          "like": 32041,
+          "coin": 622
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.091688
+        }
+      }
+    },
+    {
+      "bvid": "BV1HjmUzkEsp",
+      "aid": 117795333349145,
+      "label": 1,
+      "title": "刘邦灭秦：公元前的蒸汽压路机！！！【地图上的楚汉04】",
+      "url": "https://www.bilibili.com/video/BV1HjmUzkEsp",
+      "tid": 228,
+      "tname": "人文历史",
+      "pubdate": 1797416100,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3546791488260680,
+        "name": "舆图九州",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 27038,
+          "like": 3365,
+          "coin": 3945
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.124454
+        }
+      }
+    },
+    {
+      "bvid": "BV1BHUuzfENi",
+      "aid": 117790803499722,
+      "label": 1,
+      "title": "拳皇八神与草薙又打起来了",
+      "url": "https://www.bilibili.com/video/BV1BHUuzfENi",
+      "tid": 17,
+      "tname": "单机游戏",
+      "pubdate": 1797345258,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3745048141237762,
+        "name": "ErrorAIGC",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 202024,
+          "like": 8469,
+          "coin": 839
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.041921
+        }
+      }
+    },
+    {
+      "bvid": "BV1abUTzjE52",
+      "aid": 117789561980366,
+      "label": 1,
+      "title": "混的人教你“重返出生点”！依旧龙头厕所大聚会，常回家看看这一块",
+      "url": "https://www.bilibili.com/video/BV1abUTzjE52",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797391800,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3546863961639203,
+        "name": "网友暮雨",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 101947,
+          "like": 6549,
+          "coin": 547
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.064239
+        }
+      }
+    },
+    {
+      "bvid": "BV1kimSzmEy6",
+      "aid": 117796608410450,
+      "label": 1,
+      "title": "《执念尸》无圣光版第二季终20分钟超大杯【AI全民制作人】",
+      "url": "https://www.bilibili.com/video/BV1kimSzmEy6",
+      "tid": 256,
+      "tname": "短片",
+      "pubdate": 1797433789,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 28626247,
+        "name": "老宫特西范",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 16873,
+          "like": 2884,
+          "coin": 2893
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.170924
+        }
+      }
+    },
+    {
+      "bvid": "BV1xkUTzqEyH",
+      "aid": 117789679425916,
+      "label": 1,
+      "title": "拍什么cos要找20个群演啊？",
+      "url": "https://www.bilibili.com/video/BV1xkUTzqEyH",
+      "tid": 252,
+      "tname": "仿妆cos",
+      "pubdate": 1797328185,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 348830160,
+        "name": "Coser小烨清",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 318620,
+          "like": 47301,
+          "coin": 508
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.148456
+        }
+      }
+    },
+    {
+      "bvid": "BV1oymmzeE4Q",
+      "aid": 117795484401713,
+      "label": 1,
+      "title": "最颠覆公主童话：王子密谋入赘，女王被逼上山！迪士尼自己反自己《冰雪奇缘》全网最细拉片P2",
+      "url": "https://www.bilibili.com/video/BV1oymmzeE4Q",
+      "tid": 182,
+      "tname": "影视杂谈",
+      "pubdate": 1797416772,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 14427045,
+        "name": "M的蒙太奇笔记",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 29404,
+          "like": 4483,
+          "coin": 3306
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.152462
+        }
+      }
+    },
+    {
+      "bvid": "BV1YbUTzjEG1",
+      "aid": 117789561985311,
+      "label": 1,
+      "title": "“提欧这一段封神了，把悲伤和愤怒演绎的淋漓尽致！”【年度动画巡礼】",
+      "url": "https://www.bilibili.com/video/BV1YbUTzjEG1",
+      "tid": 86,
+      "tname": "特摄",
+      "pubdate": 1797326438,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 447662586,
+        "name": "晴天Ultraman",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 235182,
+          "like": 8053,
+          "coin": 512
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.034242
+        }
+      }
+    },
+    {
+      "bvid": "BV1BCmmzNEVP",
+      "aid": 117795501121289,
+      "label": 1,
+      "title": "“若娜瓦小姐，你知道什么是赊账吗？” | 打工死执 20",
+      "url": "https://www.bilibili.com/video/BV1BCmmzNEVP",
+      "tid": 138,
+      "tname": "搞笑",
+      "pubdate": 1797417300,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 7492169,
+        "name": "菠萝哈基蜜",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 36199,
+          "like": 6743,
+          "coin": 1583
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.186276
+        }
+      }
+    },
+    {
+      "bvid": "BV1NPCkzXExs",
+      "aid": 117777465672469,
+      "label": 1,
+      "title": "前有苦难，但是无畏！三百六十五里路之从恶魔之魂到黑魂一到黑魂二到黑魂三到血源到只狼再到艾尔登法环！！！",
+      "url": "https://www.bilibili.com/video/BV1NPCkzXExs",
+      "tid": 28,
+      "tname": "原创音乐",
+      "pubdate": 1797141828,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 85544319,
+        "name": "Bulb_Boy",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 89276,
+          "like": 6269,
+          "coin": 2420
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.07022
+        }
+      }
+    },
+    {
+      "bvid": "BV1nHU3zBEu1",
+      "aid": 117793722866533,
+      "label": 1,
+      "title": "霍英东家族有钱吗？为什么四大富豪没有他？港岛豪门发展史（3）",
+      "url": "https://www.bilibili.com/video/BV1nHU3zBEu1",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797413400,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 238365787,
+        "name": "老猫鱼不吃鱼",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 59431,
+          "like": 6124,
+          "coin": 4428
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.103044
+        }
+      }
+    },
+    {
+      "bvid": "BV1AUC9zHE8P",
+      "aid": 117785065687521,
+      "label": 1,
+      "title": "假如你给自己买了一台烤肠机！",
+      "url": "https://www.bilibili.com/video/BV1AUC9zHE8P",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797257974,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1151638210,
+        "name": "搞事明天吃什么",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 265522,
+          "like": 18567,
+          "coin": 614
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.069926
+        }
+      }
+    },
+    {
+      "bvid": "BV1hUCDz9Ekv",
+      "aid": 117782532331535,
+      "label": 1,
+      "title": "“意气风发啊，侦探大人”",
+      "url": "https://www.bilibili.com/video/BV1hUCDz9Ekv",
+      "tid": 121,
+      "tname": "GMV",
+      "pubdate": 1797336120,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 187681452,
+        "name": "柑宝",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 109901,
+          "like": 11175,
+          "coin": 2942
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.101682
+        }
+      }
+    },
+    {
+      "bvid": "BV1tZCEztEwX",
+      "aid": 117761913127216,
+      "label": 1,
+      "title": "当我的左右脑互搏画画时...",
+      "url": "https://www.bilibili.com/video/BV1tZCEztEwX",
+      "tid": 162,
+      "tname": "绘画",
+      "pubdate": 1796904257,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3747594096347825,
+        "name": "眠狼插画课助理",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 1822086,
+          "like": 300119,
+          "coin": 7521
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.164712
+        }
+      }
+    },
+    {
+      "bvid": "BV167CyzDEtZ",
+      "aid": 117778421908273,
+      "label": 1,
+      "title": "黍的面相搞定了[醒醒收藏集_肝稿]",
+      "url": "https://www.bilibili.com/video/BV167CyzDEtZ",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797156186,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 50065063,
+        "name": "易拉罐武神",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 303189,
+          "like": 73418,
+          "coin": 1390
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.242153
+        }
+      }
+    },
+    {
+      "bvid": "BV13zmUzoEEu",
+      "aid": 117794880360538,
+      "label": 1,
+      "title": "等压之神降临！当你在实战中养出40级精锐会有多恐怖？！",
+      "url": "https://www.bilibili.com/video/BV13zmUzoEEu",
+      "tid": 172,
+      "tname": "手机游戏",
+      "pubdate": 1797407361,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 255117360,
+        "name": "错眉",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 39723,
+          "like": 5312,
+          "coin": 2787
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.133726
+        }
+      }
+    },
+    {
+      "bvid": "BV1Nmm2zCEpn",
+      "aid": 117794226051855,
+      "label": 1,
+      "title": "【干员实录】坠入“地下空间”，肠粉干员如何脱困？（3）",
+      "url": "https://www.bilibili.com/video/BV1Nmm2zCEpn",
+      "tid": 17,
+      "tname": "单机游戏",
+      "pubdate": 1797418800,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3747579772800954,
+        "name": "零号处置组",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 41488,
+          "like": 8624,
+          "coin": 2247
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.207867
+        }
+      }
+    },
+    {
+      "bvid": "BV1wjCvzhE6S",
+      "aid": 117754078168933,
+      "label": 1,
+      "title": "好家伙，安娜丝塔夏也太好玩了吧【原神】",
+      "url": "https://www.bilibili.com/video/BV1wjCvzhE6S",
+      "tid": 172,
+      "tname": "手机游戏",
+      "pubdate": 1796875200,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 512839,
+        "name": "卢诺米阿玛斯宾",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 854359,
+          "like": 49047,
+          "coin": 2552
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.057408
+        }
+      }
+    },
+    {
+      "bvid": "BV1RqUPzVE5M",
+      "aid": 117789293547499,
+      "label": 1,
+      "title": "打工人把自己的命调到10倍速",
+      "url": "https://www.bilibili.com/video/BV1RqUPzVE5M",
+      "tid": 183,
+      "tname": "影视剪辑",
+      "pubdate": 1797325200,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 40656941,
+        "name": "冒牌行星",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 149934,
+          "like": 12137,
+          "coin": 601
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.080949
+        }
+      }
+    },
+    {
+      "bvid": "BV1JdUTzZEj9",
+      "aid": 117791474587931,
+      "label": 1,
+      "title": "小心震荡⚠️瓦哩师徒杯S4倒计时2天！",
+      "url": "https://www.bilibili.com/video/BV1JdUTzZEj9",
+      "tid": 27,
+      "tname": "综合",
+      "pubdate": 1797411900,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1265680561,
+        "name": "永雏塔菲",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 283021,
+          "like": 18952,
+          "coin": 1182
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.066963
+        }
+      }
+    },
+    {
+      "bvid": "BV1vPyPzwEug",
+      "aid": 117772348555639,
+      "label": 1,
+      "title": "三号楼猫抓板猫窝不看直播也能买",
+      "url": "https://www.bilibili.com/video/BV1vPyPzwEug",
+      "tid": 218,
+      "tname": "喵星人",
+      "pubdate": 1797064082,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 508416316,
+        "name": "本喵叫兔兔",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 230560,
+          "like": 22560,
+          "coin": 1673
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.097849
+        }
+      }
+    },
+    {
+      "bvid": "BV1yMUuzBEJe",
+      "aid": 117790618951672,
+      "label": 1,
+      "title": "《如果爸爸能保护你呢？那爸爸就是我的大英雄啦！》",
+      "url": "https://www.bilibili.com/video/BV1yMUuzBEJe",
+      "tid": 65,
+      "tname": "网络游戏",
+      "pubdate": 1797342519,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1543008588,
+        "name": "君临天人城",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 69924,
+          "like": 8440,
+          "coin": 2292
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.120702
+        }
+      }
+    },
+    {
+      "bvid": "BV1bCC2zrEiR",
+      "aid": 117778774231880,
+      "label": 1,
+      "title": "“总有一道彩虹 是为了照亮你而来”",
+      "url": "https://www.bilibili.com/video/BV1bCC2zrEiR",
+      "tid": 183,
+      "tname": "影视剪辑",
+      "pubdate": 1797161833,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3747566206323605,
+        "name": "绣泽之剪",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 95170,
+          "like": 15129,
+          "coin": 1440
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.158968
+        }
+      }
+    },
+    {
+      "bvid": "BV1mPUuz3EFG",
+      "aid": 117791004824839,
+      "label": 1,
+      "title": "做1500块凤梨酥 完整版",
+      "url": "https://www.bilibili.com/video/BV1mPUuz3EFG",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797412500,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3461570604566577,
+        "name": "苟宋贰",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 61257,
+          "like": 5049,
+          "coin": 1631
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.082423
+        }
+      }
+    },
+    {
+      "bvid": "BV1qDCsz4E8y",
+      "aid": 117766711417526,
+      "label": 1,
+      "title": "【明日方舟】A S M R ⑧ .mp4",
+      "url": "https://www.bilibili.com/video/BV1qDCsz4E8y",
+      "tid": 47,
+      "tname": "同人·手书",
+      "pubdate": 1796977624,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 105276888,
+        "name": "峥龙一",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 351773,
+          "like": 37216,
+          "coin": 20519
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.105795
+        }
+      }
+    },
+    {
+      "bvid": "BV1D2CzzxEmj",
+      "aid": 117757567830403,
+      "label": 1,
+      "title": "本月第五个刻着符号的死者… 原创克苏鲁剧集「不眠者」第一集「跑团TV」衍生剧【AI月月抢位赛】",
+      "url": "https://www.bilibili.com/video/BV1D2CzzxEmj",
+      "tid": 183,
+      "tname": "影视剪辑",
+      "pubdate": 1796877000,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 11447002,
+        "name": "ErinGoBragh",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 265089,
+          "like": 32194,
+          "coin": 10748
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.121446
+        }
+      }
+    },
+    {
+      "bvid": "BV12oUKzMERN",
+      "aid": 117790249848656,
+      "label": 1,
+      "title": "巨资打造的ai《一拳超人》 埼玉vs星空狼",
+      "url": "https://www.bilibili.com/video/BV12oUKzMERN",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797336674,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 477822347,
+        "name": "夏末Red",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 129765,
+          "like": 5724,
+          "coin": 869
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.044111
+        }
+      }
+    },
+    {
+      "bvid": "BV1csCUzYEjZ",
+      "aid": 117780015809415,
+      "label": 1,
+      "title": "【太空之王】“你不要那样看着我的眼睛”",
+      "url": "https://www.bilibili.com/video/BV1csCUzYEjZ",
+      "tid": 24,
+      "tname": "MAD·AMV",
+      "pubdate": 1797180841,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 77029121,
+        "name": "KanemetisClark",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 211186,
+          "like": 11524,
+          "coin": 570
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.054568
+        }
+      }
+    },
+    {
+      "bvid": "BV1QzC2z5EkZ",
+      "aid": 117778757517665,
+      "label": 1,
+      "title": "我好像真的有点老了...",
+      "url": "https://www.bilibili.com/video/BV1QzC2z5EkZ",
+      "tid": 243,
+      "tname": "乐评盘点",
+      "pubdate": 1797161579,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 300994119,
+        "name": "沙雕网友咸叽叽",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 286868,
+          "like": 28716,
+          "coin": 731
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.100102
+        }
+      }
+    },
+    {
+      "bvid": "BV1DFmUzWEtz",
+      "aid": 117795517960315,
+      "label": 1,
+      "title": "西个哩个哒",
+      "url": "https://www.bilibili.com/video/BV1DFmUzWEtz",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797417356,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3537107247172282,
+        "name": "困雀雀",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 63063,
+          "like": 11656,
+          "coin": 601
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.184831
+        }
+      }
+    },
+    {
+      "bvid": "BV1tfCXzRECj",
+      "aid": 117783455078723,
+      "label": 1,
+      "title": "#上海 自助没吃爽，青龙几乎没有上，#小胖爱生活 祝您健康幸福",
+      "url": "https://www.bilibili.com/video/BV1tfCXzRECj",
+      "tid": 215,
+      "tname": "美食记录",
+      "pubdate": 1797242400,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 157549658,
+        "name": "小胖爱生活-本人",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 225517,
+          "like": 11656,
+          "coin": 574
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.051686
+        }
+      }
+    },
+    {
+      "bvid": "BV1PQmUzUEQq",
+      "aid": 117795014582203,
+      "label": 1,
+      "title": "我的法宝都是规则系-第四百零四集： 魔中之魔，艰难取泪！",
+      "url": "https://www.bilibili.com/video/BV1PQmUzUEQq",
+      "tid": 47,
+      "tname": "同人·手书",
+      "pubdate": 1797418800,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 474417988,
+        "name": "奇遇王小凡",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 40629,
+          "like": 5775,
+          "coin": 2573
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.14214
+        }
+      }
+    },
+    {
+      "bvid": "BV1YrCjzhEzW",
+      "aid": 117761325925688,
+      "label": 1,
+      "title": "《复联5》15分钟片段主观评价，观感如何？怎么和我想的完全不一样？",
+      "url": "https://www.bilibili.com/video/BV1YrCjzhEzW",
+      "tid": 182,
+      "tname": "影视杂谈",
+      "pubdate": 1796895849,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 39777637,
+        "name": "超英队长",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 506586,
+          "like": 11236,
+          "coin": 1060
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.02218
+        }
+      }
+    },
+    {
+      "bvid": "BV1vwyPzYE8K",
+      "aid": 117772298224667,
+      "label": 1,
+      "title": "《酒鬼女神的酒诡》用自由视角居然发现地图外的棍木",
+      "url": "https://www.bilibili.com/video/BV1vwyPzYE8K",
+      "tid": 17,
+      "tname": "单机游戏",
+      "pubdate": 1797062804,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1860532343,
+        "name": "客阙",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 1093100,
+          "like": 47922,
+          "coin": 553
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.04384
+        }
+      }
+    },
+    {
+      "bvid": "BV1V8CHz5E7i",
+      "aid": 117764614261162,
+      "label": 1,
+      "title": "外国音乐人如何评价沈腾反战神作《欢迎来龙餐馆》？",
+      "url": "https://www.bilibili.com/video/BV1V8CHz5E7i",
+      "tid": 243,
+      "tname": "乐评盘点",
+      "pubdate": 1796954270,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1023951201,
+        "name": "拉美小姐姐Waleska",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 332562,
+          "like": 9276,
+          "coin": 2595
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.027893
+        }
+      }
+    },
+    {
+      "bvid": "BV1bVCtznE31",
+      "aid": 117767298816561,
+      "label": 1,
+      "title": "不放琉璃！怎么搞定小空间极致声光？！哈曼卡顿曜石2实测",
+      "url": "https://www.bilibili.com/video/BV1bVCtznE31",
+      "tid": 95,
+      "tname": "数码",
+      "pubdate": 1796989094,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3546383418133395,
+        "name": "测评菌TOP",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 167375,
+          "like": 5948,
+          "coin": 1088
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.035537
+        }
+      }
+    },
+    {
+      "bvid": "BV1RYU3zFEc5",
+      "aid": 117793672463239,
+      "label": 1,
+      "title": "我是林书豪，今天我入驻B站了！",
+      "url": "https://www.bilibili.com/video/BV1RYU3zFEc5",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797404400,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3747580244660131,
+        "name": "JeremyLin林书豪",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 109005,
+          "like": 7916,
+          "coin": 1112
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.072621
+        }
+      }
+    },
+    {
+      "bvid": "BV1QPCjzdEay",
+      "aid": 117759849537202,
+      "label": 1,
+      "title": "时间过得太快，转眼又是一周年",
+      "url": "https://www.bilibili.com/video/BV1QPCjzdEay",
+      "tid": 172,
+      "tname": "手机游戏",
+      "pubdate": 1796983200,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1603597153,
+        "name": "才奇X",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 686632,
+          "like": 72772,
+          "coin": 15706
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.105984
+        }
+      }
+    },
+    {
+      "bvid": "BV1CrC4z3ETg",
+      "aid": 117767919370587,
+      "label": 1,
+      "title": "“ 双 区 恋 爱 大 师 ”",
+      "url": "https://www.bilibili.com/video/BV1CrC4z3ETg",
+      "tid": 121,
+      "tname": "GMV",
+      "pubdate": 1797390000,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 114397228,
+        "name": "MJ小林大人嗷",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 66099,
+          "like": 5997,
+          "coin": 546
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.090728
+        }
+      }
+    },
+    {
+      "bvid": "BV1kMUuzBEfa",
+      "aid": 117790618946990,
+      "label": 1,
+      "title": "【UR-EX-8突袭】双人半挂机 简单好抄 解放大脑 一遍过",
+      "url": "https://www.bilibili.com/video/BV1kMUuzBEfa",
+      "tid": 172,
+      "tname": "手机游戏",
+      "pubdate": 1797367020,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 430244519,
+        "name": "尝试自律的酣睡猪",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 112295,
+          "like": 3227,
+          "coin": 1417
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.028737
+        }
+      }
+    },
+    {
+      "bvid": "BV1Mfm1z7E4j",
+      "aid": 117794763047063,
+      "label": 1,
+      "title": "【干货】考研和《复联5》时间冲突，应该去哪个？",
+      "url": "https://www.bilibili.com/video/BV1Mfm1z7E4j",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797413400,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 482213447,
+        "name": "闪电侠-flash",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 123200,
+          "like": 12998,
+          "coin": 681
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.105503
+        }
+      }
+    },
+    {
+      "bvid": "BV1LoUAzrEMG",
+      "aid": 117787649384339,
+      "label": 1,
+      "title": "GPT6.3Astra发布后，深感“大睡大玩”必要性",
+      "url": "https://www.bilibili.com/video/BV1LoUAzrEMG",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1797329926,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 399567877,
+        "name": "毛豆不数羊",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 129153,
+          "like": 3746,
+          "coin": 898
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.029004
+        }
+      }
+    },
+    {
+      "bvid": "BV15PCXzYEeL",
+      "aid": 117784059118586,
+      "label": 1,
+      "title": "“可那些没有天赋的人呐”",
+      "url": "https://www.bilibili.com/video/BV15PCXzYEeL",
+      "tid": 250,
+      "tname": "出行",
+      "pubdate": 1797242405,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 44069838,
+        "name": "陳楚念",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 356250,
+          "like": 57663,
+          "coin": 765
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.161861
+        }
+      }
+    },
+    {
+      "bvid": "BV1EZCMzmE4N",
+      "aid": 117738676689274,
+      "label": 1,
+      "title": "【洛天依】心做し · 中文填词：虚拟的我，于你又算作什么呢...【心理作用】【蝶々P】",
+      "url": "https://www.bilibili.com/video/BV1EZCMzmE4N",
+      "tid": 47,
+      "tname": "同人·手书",
+      "pubdate": 1796979600,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1327449089,
+        "name": "元谋YUMI",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 145571,
+          "like": 30300,
+          "coin": 7660
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.208146
+        }
+      }
+    },
+    {
+      "bvid": "BV1dAmmzaEvg",
+      "aid": 117793991167557,
+      "label": 1,
+      "title": "《绝区零》耀嘉音新歌「十万次心跳」百万级录音棚试听",
+      "url": "https://www.bilibili.com/video/BV1dAmmzaEvg",
+      "tid": 130,
+      "tname": "音乐综合",
+      "pubdate": 1797415200,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3493082817366845,
+        "name": "JLRS-jayfm",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 31644,
+          "like": 3415,
+          "coin": 545
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.107919
+        }
+      }
+    },
+    {
+      "bvid": "BV1xSU3zEEz7",
+      "aid": 117793487848314,
+      "label": 1,
+      "title": "黑暗M78 第102集【AI全民制作人】",
+      "url": "https://www.bilibili.com/video/BV1xSU3zEEz7",
+      "tid": 153,
+      "tname": "国产动画",
+      "pubdate": 1797422400,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 18928423,
+        "name": "香菜左转不送",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 47539,
+          "like": 4099,
+          "coin": 1018
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.086224
+        }
+      }
+    },
+    {
+      "bvid": "BV1ADm2zrEtz",
+      "aid": 117793856953723,
+      "label": 1,
+      "title": "我是如何制作大份asmr的",
+      "url": "https://www.bilibili.com/video/BV1ADm2zrEtz",
+      "tid": 47,
+      "tname": "同人·手书",
+      "pubdate": 1797391757,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 105276888,
+        "name": "峥龙一",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 30300,
+          "like": 5510,
+          "coin": 2946
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.181848
+        }
+      }
+    },
+    {
+      "bvid": "BV1sumUz7ED5",
+      "aid": 117795215908219,
+      "label": 1,
+      "title": "《回档修仙》番外：提词人",
+      "url": "https://www.bilibili.com/video/BV1sumUz7ED5",
+      "tid": 47,
+      "tname": "同人·手书",
+      "pubdate": 1797415200,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3546577855580381,
+        "name": "阿喵没有黑眼圈",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 35365,
+          "like": 5038,
+          "coin": 2634
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.142457
+        }
+      }
+    },
+    {
+      "bvid": "BV1Mfm1z7E3g",
+      "aid": 117794763047995,
+      "label": 1,
+      "title": "大肥鱼：“雪人缺鼻子，小克你头顶那个借我用一下！”",
+      "url": "https://www.bilibili.com/video/BV1Mfm1z7E3g",
+      "tid": 218,
+      "tname": "喵星人",
+      "pubdate": 1797405519,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3747582195011300,
+        "name": "Yukyra",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 87395,
+          "like": 12247,
+          "coin": 649
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.140134
+        }
+      }
+    },
+    {
+      "bvid": "BV1BhCUztEtx",
+      "aid": 117779948640952,
+      "label": 1,
+      "title": "五款冬日暖心泡面，哪道是你的最爱",
+      "url": "https://www.bilibili.com/video/BV1BhCUztEtx",
+      "tid": 215,
+      "tname": "美食记录",
+      "pubdate": 1797217200,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1143898753,
+        "name": "李哥我饿了",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 368635,
+          "like": 27275,
+          "coin": 949
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.073989
+        }
+      }
+    },
+    {
+      "bvid": "BV1y4CRzsE35",
+      "aid": 117784377822275,
+      "label": 1,
+      "title": "掉价掉得都快跟白电池一个价了",
+      "url": "https://www.bilibili.com/video/BV1y4CRzsE35",
+      "tid": 17,
+      "tname": "单机游戏",
+      "pubdate": 1797247351,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 178750100,
+        "name": "阴间滴贰哈鸽鸽",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 284929,
+          "like": 12793,
+          "coin": 626
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.044899
+        }
+      }
+    },
+    {
+      "bvid": "BV1i4Cyz1ECc",
+      "aid": 117778388557194,
+      "label": 1,
+      "title": "蜜汁鸡腿饭超详细教程！做法简单巨好吃",
+      "url": "https://www.bilibili.com/video/BV1i4Cyz1ECc",
+      "tid": 76,
+      "tname": "美食制作",
+      "pubdate": 1797155875,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 48474560,
+        "name": "袁锐-萌新的圆",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 112240,
+          "like": 7640,
+          "coin": 742
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.068068
+        }
+      }
+    },
+    {
+      "bvid": "BV1FYUKzRE3B",
+      "aid": 117790434401200,
+      "label": 1,
+      "title": "为了这些内幕，我们差点被工程师扫地出门…",
+      "url": "https://www.bilibili.com/video/BV1FYUKzRE3B",
+      "tid": 247,
+      "tname": "新能源车",
+      "pubdate": 1797339745,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 36044181,
+        "name": "大家车言论",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 110024,
+          "like": 5477,
+          "coin": 1280
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.04978
+        }
+      }
+    },
+    {
+      "bvid": "BV1pDUTzwE2H",
+      "aid": 117789662646532,
+      "label": 1,
+      "title": "隧夜轮回 (索眼幽轮) 第七集 与君共舞 动画 悬疑 微恐怖",
+      "url": "https://www.bilibili.com/video/BV1pDUTzwE2H",
+      "tid": 47,
+      "tname": "同人·手书",
+      "pubdate": 1797411600,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 501642082,
+        "name": "萧一白呀",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 52777,
+          "like": 5504,
+          "coin": 1526
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.104288
+        }
+      }
+    },
+    {
+      "bvid": "BV18CC2zrE1s",
+      "aid": 117778774235775,
+      "label": 1,
+      "title": "开局我只是一只小小虫",
+      "url": "https://www.bilibili.com/video/BV18CC2zrE1s",
+      "tid": 65,
+      "tname": "网络游戏",
+      "pubdate": 1797161725,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3451754,
+        "name": "觅渡Dzg",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 512053,
+          "like": 28371,
+          "coin": 626
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.055406
+        }
+      }
+    },
+    {
+      "bvid": "BV1hdCRzvEzG",
+      "aid": 117784327488491,
+      "label": 1,
+      "title": "《幻兽帕鲁》1.1版本「并肩同行」现已上线！塔主招募、帕鲁新衣、全新家具......等你来探索！",
+      "url": "https://www.bilibili.com/video/BV1hdCRzvEzG",
+      "tid": 17,
+      "tname": "单机游戏",
+      "pubdate": 1797303899,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1204574558,
+        "name": "Palworld幻兽帕鲁",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 173863,
+          "like": 11402,
+          "coin": 638
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.06558
+        }
+      }
+    },
+    {
+      "bvid": "BV1CMC9zUENN",
+      "aid": 117783153149500,
+      "label": 1,
+      "title": "不是 这也太魂了！啊？又是类魂?",
+      "url": "https://www.bilibili.com/video/BV1CMC9zUENN",
+      "tid": 171,
+      "tname": "电子竞技",
+      "pubdate": 1797390000,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 390534245,
+        "name": "宵晚同学",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 66556,
+          "like": 6589,
+          "coin": 1113
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.098999
+        }
+      }
+    },
+    {
+      "bvid": "BV1TKmUznE7Z",
+      "aid": 117795182485173,
+      "label": 1,
+      "title": "法拉利FUV车主为什么买了一辆智界RX？",
+      "url": "https://www.bilibili.com/video/BV1TKmUznE7Z",
+      "tid": 176,
+      "tname": "汽车生活",
+      "pubdate": 1797415521,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 50693252,
+        "name": "飞飞的车COOL",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 55216,
+          "like": 13440,
+          "coin": 5662
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.243408
+        }
+      }
+    },
+    {
+      "bvid": "BV1iDCpzUEwy",
+      "aid": 117763926397416,
+      "label": 1,
+      "title": "当教育局领导要来突击检查【AI整活放映厅】",
+      "url": "https://www.bilibili.com/video/BV1iDCpzUEwy",
+      "tid": 21,
+      "tname": "日常",
+      "pubdate": 1796935156,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 476775070,
+        "name": "只因寄太美哦",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 389177,
+          "like": 37669,
+          "coin": 1986
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.096791
+        }
+      }
+    },
+    {
+      "bvid": "BV14wm2z5Exi",
+      "aid": 117794393824702,
+      "label": 1,
+      "title": "【蓝牙音箱测评】角落声光氛围感的神！卧室书房电竞房都能用？哈曼卡顿曜石2代值得买吗？？",
+      "url": "https://www.bilibili.com/video/BV14wm2z5Exi",
+      "tid": 233,
+      "tname": "极客DIY",
+      "pubdate": 1797411600,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3546890348006167,
+        "name": "星源爱丶",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 27457,
+          "like": 3259,
+          "coin": 809
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.118695
+        }
+      }
+    },
+    {
+      "bvid": "BV1TjUKziEdc",
+      "aid": 117790350514666,
+      "label": 1,
+      "title": "宅老家一年了，看100块钱能在农村买到啥。找到了好的庇护所，寒潮退去要出去浪了。",
+      "url": "https://www.bilibili.com/video/BV1TjUKziEdc",
+      "tid": 251,
+      "tname": "三农",
+      "pubdate": 1797340137,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 1625060795,
+        "name": "浪仔小牛",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 141829,
+          "like": 6957,
+          "coin": 3439
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.049052
+        }
+      }
+    },
+    {
+      "bvid": "BV1ZpmUziEMT",
+      "aid": 117795266494900,
+      "label": 1,
+      "title": "考研政治，分析题抄材料教程！（答题格式示范）",
+      "url": "https://www.bilibili.com/video/BV1ZpmUziEMT",
+      "tid": 208,
+      "tname": "校园学习",
+      "pubdate": 1797413558,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 613152229,
+        "name": "苏一说了",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 52039,
+          "like": 3089,
+          "coin": 2264
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.059359
+        }
+      }
+    },
+    {
+      "bvid": "BV1YEUAzqEgK",
+      "aid": 117788270136305,
+      "label": 1,
+      "title": "“至此，神性已成！！！”",
+      "url": "https://www.bilibili.com/video/BV1YEUAzqEgK",
+      "tid": 121,
+      "tname": "GMV",
+      "pubdate": 1797393600,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 7594110,
+        "name": "烽火湛蓝",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 75783,
+          "like": 13468,
+          "coin": 1305
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.177718
+        }
+      }
+    },
+    {
+      "bvid": "BV1mhCfzMEbq",
+      "aid": 117770972829935,
+      "label": 1,
+      "title": "“这不是打不打得过的问题。”",
+      "url": "https://www.bilibili.com/video/BV1mhCfzMEbq",
+      "tid": 183,
+      "tname": "影视剪辑",
+      "pubdate": 1797046800,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 11164854,
+        "name": "乐马不要加班_Edit",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 167219,
+          "like": 7315,
+          "coin": 995
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.043745
+        }
+      }
+    },
+    {
+      "bvid": "BV1VBCxzsEg4",
+      "aid": 117766124209337,
+      "label": 1,
+      "title": "如何培养不紧张的能力？",
+      "url": "https://www.bilibili.com/video/BV1VBCxzsEg4",
+      "tid": 201,
+      "tname": "科学科普",
+      "pubdate": 1796968714,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 632132935,
+        "name": "薛定谔学习的吴同学",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 75352,
+          "like": 10727,
+          "coin": 949
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.142359
+        }
+      }
+    },
+    {
+      "bvid": "BV1zVUTz4ErM",
+      "aid": 117789796860075,
+      "label": 1,
+      "title": "当自雪地主直播5.0【白王子之吻】",
+      "url": "https://www.bilibili.com/video/BV1zVUTz4ErM",
+      "tid": 256,
+      "tname": "短片",
+      "pubdate": 1797330334,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 267355040,
+        "name": "-王梓陌",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 117541,
+          "like": 14949,
+          "coin": 678
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.127181
+        }
+      }
+    },
+    {
+      "bvid": "BV1AfUwzHEVh",
+      "aid": 117788219868815,
+      "label": 1,
+      "title": "不论开拓还是终末我都会一直陪着你",
+      "url": "https://www.bilibili.com/video/BV1AfUwzHEVh",
+      "tid": 47,
+      "tname": "同人·手书",
+      "pubdate": 1797305762,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 3632306231183916,
+        "name": "远梦藏星河",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 187878,
+          "like": 32247,
+          "coin": 514
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.171638
+        }
+      }
+    },
+    {
+      "bvid": "BV1eEUAzqEk9",
+      "aid": 117788270139225,
+      "label": 1,
+      "title": "🔥发给玩三角洲的朋友并什么都不说🔥【AI MV大赛】",
+      "url": "https://www.bilibili.com/video/BV1eEUAzqEk9",
+      "tid": 22,
+      "tname": "鬼畜调教",
+      "pubdate": 1797306917,
+      "first_seen_ts": 1797448318,
+      "up": {
+        "mid": 28284160,
+        "name": "瞬鸽鸽",
+        "follower": null
+      },
+      "snapshots": {
+        "0h": {
+          "ts": 1797448318,
+          "view": 125958,
+          "like": 7714,
+          "coin": 1138
+        }
+      },
+      "features": {
+        "0h": {
+          "like_rate": 0.061243
         }
       }
     }
