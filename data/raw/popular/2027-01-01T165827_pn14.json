@@ -1,0 +1,92 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "list": [
+      {
+        "aid": 117886869837246,
+        "videos": 1,
+        "tid": 21,
+        "tname": "日常",
+        "copyright": 3,
+        "pic": "http://i0.hdslb.com/bfs/archive/3f25b18a557521b6a45e88eaf80be32a16fff767.jpg",
+        "title": "【周深｜舞台】《音乐缘计划》第三季EP09带来《可以拥有想要的人生吗》舞台",
+        "pubdate": 1798811210,
+        "ctime": 1798811211,
+        "desc": "按自己的节奏，做自己的光，守住心底的山海。经历过的，都是独属于自己的风景。",
+        "state": 0,
+        "duration": 246,
+        "mission_id": 4075546,
+        "rights": {
+          "bp": 0,
+          "elec": 0,
+          "download": 0,
+          "movie": 0,
+          "pay": 0,
+          "hd5": 0,
+          "no_reprint": 0,
+          "autoplay": 1,
+          "ugc_pay": 0,
+          "is_cooperation": 0,
+          "ugc_pay_preview": 0,
+          "no_background": 0,
+          "arc_pay": 0,
+          "pay_free_watch": 0
+        },
+        "owner": {
+          "mid": 3546694058773380,
+          "name": "周深工作室",
+          "face": "https://i0.hdslb.com/bfs/new_dyn/d5166e51af82f9c822b1c6f36fcd254c412800797.png"
+        },
+        "stat": {
+          "aid": 117886869837246,
+          "view": 14688,
+          "danmaku": 156,
+          "reply": 180,
+          "favorite": 1415,
+          "coin": 2393,
+          "share": 140,
+          "now_rank": 0,
+          "his_rank": 0,
+          "like": 3902,
+          "dislike": 0,
+          "vt": 0,
+          "vv": 14688,
+          "fav_g": 0,
+          "like_g": 2
+        },
+        "dynamic": "",
+        "cid": 44982603354,
+        "dimension": {
+          "width": 1920,
+          "height": 1080,
+          "rotate": 0
+        },
+        "short_link_v2": "https://b23.tv/BV1Ba2vzcEm2",
+        "first_frame": "http://i1.hdslb.com/bfs/storyff/_00000fjfle148qung2u90h7vnrecsab_firsti.jpg",
+        "pub_location": "广西",
+        "cover43": "http://i1.hdslb.com/bfs/archive/731f6afa800477a7ca07a0e914d66f71e7b63e93.jpg",
+        "tidv2": 2018,
+        "tnamev2": "音乐现场",
+        "pid_v2": 1003,
+        "pid_name_v2": "音乐",
+        "attribute_v3": 4,
+        "current_state": 0,
+        "global_state": 0,
+        "human_type_id": 1003,
+        "bvid": "BV1Ba2vzcEm2",
+        "season_type": 0,
+        "is_ogv": false,
+        "ogv_info": null,
+        "enable_vt": 0,
+        "ai_rcmd": null,
+        "rcmd_reason": {
+          "content": "",
+          "corner_mark": 0
+        }
+      }
+    ],
+    "no_more": false
+  }
+}
